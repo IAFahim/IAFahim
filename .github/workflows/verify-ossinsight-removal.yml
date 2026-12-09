@@ -1,0 +1,35 @@
+name: Verify exact OSSInsight removal
+on:
+  push:
+    branches: [dot/ossinsight-proof]
+permissions: {}
+jobs:
+  readme:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Verify pinned README bytes and reject the restored widget
+        env:
+          BEFORE: 61919888b7d8c0c5acbf961015f2eab8436173f2
+          AFTER: dca0da68a254589e3c68cc3c5cde25c97c6d97e3
+        run: |
+          curl -fsSL --retry 2 "https://raw.githubusercontent.com/IAFahim/IAFahim/$BEFORE/README.md" -o before.md
+          curl -fsSL --retry 2 "https://raw.githubusercontent.com/IAFahim/IAFahim/$AFTER/README.md" -o after.md
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          before, after = (Path(name).read_bytes() for name in ("before.md", "after.md"))
+          domain = re.compile(rb"(?:https?:)?//(?:[a-z0-9-]+\.)*ossinsight\.io\b", re.I)
+          block = re.compile(rb'^<a href="https://next\.ossinsight\.io/widgets/[^\n]+\n[\s\S]*?^</a>\n\n', re.M)
+          matches = list(block.finditer(before))
+          assert len(matches) == 1 and len(domain.findall(before)) == 3
+          start, end = matches[0].span()
+          expected = before[:start] + before[end:]
+          def accepts(buf):
+              return not domain.search(buf) and buf == expected
+          assert accepts(after), "unexpected README diff or OSSInsight remains"
+          restored = after[:start] + before[start:end] + after[start:]
+          assert restored == before and not accepts(restored), "planted restoration was not rejected"
+          print(f"PASS: three retired URLs removed; {end-start} bytes in one block, all remaining bytes identical")
+          print("PASS: planted restoration rejected")
+          PY
