@@ -5,15 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2026-12-16 Asia/Dhaka -->
+<!-- date: 2020-04-11 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Frent"><img src="assets/repo-gallery/frent.png" width="220" alt="Frent: Native archetype storage packed into one allocation"></a>
-  <a href="https://github.com/IAFahim/gods-eye-view"><img src="assets/repo-gallery/gods-eye-view.png" width="220" alt="gods-eye-view: Office pins remember only the person’s own switch"></a>
-  <a href="https://github.com/IAFahim/needle-cs"><img src="assets/repo-gallery/needle-cs.png" width="220" alt="needle-cs: Exact six-head attention score tile under review"></a>
-  <a href="https://github.com/IAFahim/Pinhole.Net"><img src="assets/repo-gallery/pinhole-net.png" width="220" alt="Pinhole.Net: Large-file hashing CPU optimization under review"></a>
-  <a href="https://github.com/IAFahim/uttara"><img src="assets/repo-gallery/uttara.png" width="220" alt="uttara: Recessed windows and industrial wall panels under review"></a>
+  <a href="https://github.com/IAFahim/project_outbreak"><img src="assets/repo-gallery/project-outbreak.png" width="220" alt="project_outbreak: First C program prints hello"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
