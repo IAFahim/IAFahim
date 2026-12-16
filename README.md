@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2021-05-10 Asia/Dhaka -->
+<!-- date: 2021-05-12 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/ISA-Anybit"><img src="assets/repo-gallery/isa-anybit.png" width="220" alt="ISA-Anybit: normalized case and blocked malformed instructions and zero-register writes"></a>
+  <a href="https://github.com/IAFahim/ISA-Anybit"><img src="assets/repo-gallery/isa-anybit.png" width="220" alt="ISA-Anybit: added a raw hexadecimal memory export for Logisim"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
