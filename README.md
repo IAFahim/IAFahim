@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2020-04-11 Asia/Dhaka -->
+<!-- date: 2020-04-12 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/project_outbreak"><img src="assets/repo-gallery/project-outbreak.png" width="220" alt="project_outbreak: First C program prints hello"></a>
+  <a href="https://github.com/IAFahim/project_outbreak"><img src="assets/repo-gallery/project-outbreak.png" width="220" alt="project_outbreak: C life simulator prototype gains a menu, health, food, and transport"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
