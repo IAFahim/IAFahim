@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2021-05-08 Asia/Dhaka -->
+<!-- date: 2021-05-09 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/ISA-Anybit"><img src="assets/repo-gallery/isa-anybit.png" width="220" alt="ISA-Anybit: Java assembler prototype emits binary and hexadecimal"></a>
+  <a href="https://github.com/IAFahim/ISA-Anybit"><img src="assets/repo-gallery/isa-anybit.png" width="220" alt="ISA-Anybit: split the assembler into five classes and fixed binary padding"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
