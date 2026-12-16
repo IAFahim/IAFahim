@@ -1,3 +1,9 @@
+<!-- profile-progress-portrait:start -->
+## From the workshop
+
+![Illustrated progress: an animation cutout with swappable parts beside a wood-and-brass engineering workbench.](assets/progress-portrait.png)
+<!-- profile-progress-portrait:end -->
+
 <a href="https://github.com/IAFahim">
   <img src="https://github-widgetbox.vercel.app/api/profile?username=IAFahim&data=followers,repositories,commits&theme=dark" alt="GitHub WidgetBox" width="100%" height="0%">
 </a>
@@ -25,3 +31,4 @@
   <img width=400 align="center" src="https://count.getloli.com/@IAFahim?name=IAFahim&theme=normal-1&padding=6&offset=0&align=center&scale=1&pixelated=1&darkmode=auto" />
 </a>
 </div>
+
