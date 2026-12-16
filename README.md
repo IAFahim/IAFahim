@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2020-04-22 Asia/Dhaka -->
+<!-- date: 2020-04-28 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/project_outbreak"><img src="assets/repo-gallery/project-outbreak.png" width="220" alt="project_outbreak: Life simulator adds purchasable education milestones"></a>
+  <a href="https://github.com/IAFahim/project_outbreak"><img src="assets/repo-gallery/project-outbreak.png" width="220" alt="project_outbreak: C prototype selects and opens files by extension"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
