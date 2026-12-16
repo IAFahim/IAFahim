@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2020-05-02 Asia/Dhaka -->
+<!-- date: 2020-05-04 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/scraper"><img src="assets/repo-gallery/scraper.png" width="220" alt="scraper: early C heuristic extracts time-like strings from prose"></a>
+  <a href="https://github.com/IAFahim/scraper"><img src="assets/repo-gallery/scraper.png" width="220" alt="scraper: refined time-like ranges, punctuation and long digit limits"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
