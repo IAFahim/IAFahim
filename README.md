@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2020-04-14 Asia/Dhaka -->
+<!-- date: 2020-04-16 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/project_outbreak"><img src="assets/repo-gallery/project-outbreak.png" width="220" alt="project_outbreak: Life simulator adds priced meals, health, age, and savings"></a>
+  <a href="https://github.com/IAFahim/project_outbreak"><img src="assets/repo-gallery/project-outbreak.png" width="220" alt="project_outbreak: Life simulator adds clinic care, rest, purchase limits and saved dates"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
