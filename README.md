@@ -1,7 +1,7 @@
 <!-- profile-progress-portrait:start -->
 ## From the workshop
 
-![Illustrated progress: an animation cutout with swappable parts beside a wood-and-brass engineering workbench.](assets/progress-portrait.png)
+![Workshop illustration of a draft Bangladeshi do-chala game asset, its detached hinge, and lower-detail studies beside a book of early project history.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
