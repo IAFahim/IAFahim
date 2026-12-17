@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-09-19 Asia/Dhaka -->
+<!-- date: 2022-09-21 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/IAFahim"><img src="assets/repo-gallery/iafahim.png" width="220" alt="The profile’s centered landscape banner is linked to an external frame, illustrating the change to its hosted source"></a>
+  <a href="https://github.com/IAFahim/cp_with_cs"><img src="assets/repo-gallery/cp-with-cs.png" width="220" alt="A C# console and rows of colored tiles illustrate the first contest exercise, which checks whether groups stay together"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
