@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-12-25 Asia/Dhaka -->
+<!-- date: 2022-12-30 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A profile switch reveals a code for phone sync"></a>
-  <a href="https://github.com/IAFahim/CSE327"><img src="assets/repo-gallery/cse327.png" width="220" alt="A mobile camera scanner gives way to scrollable project cards"></a>
+  <a href="https://github.com/IAFahim/give_lot_of_views_to_mos"><img src="assets/repo-gallery/give-lot-of-views-to-mos.png" width="220" alt="A metronome and mechanical counter illustrate the day's Rust timer work."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
