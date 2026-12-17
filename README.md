@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-08-15 Asia/Dhaka -->
+<!-- date: 2023-08-20 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/luisoliveiras/scriptable-states"><img src="assets/repo-gallery/scriptable-states.png" width="220" alt="Four marked compartments represent the existing entry, exit, physics and state action lists."></a>
+  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A sea test sheet with stylized contour lines floats over a square wireframe tile."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
