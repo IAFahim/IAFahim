@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-08-03 Asia/Dhaka -->
+<!-- date: 2023-08-06 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A camera follows a curved path over an isolated test surface with foamy waves."></a>
-  <a href="https://github.com/IAFahim/IAFahim"><img src="assets/repo-gallery/iafahim.png" width="220" alt="An abstract portfolio thumbnail is swapped for a refreshed preview card."></a>
+  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A small model boat makes a curved wake beside a camera cue."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
