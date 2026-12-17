@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-08-12 Asia/Dhaka -->
+<!-- date: 2023-08-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/CardTrinity"><img src="assets/repo-gallery/cardtrinity.png" width="220" alt="Card suit swatches sit beside an animation strip with one unfinished frame."></a>
+  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A shoreline material study shows a foamy edge and granite, moss, sandstone and snow rock samples."></a>
+  <a href="https://github.com/IAFahim/barracuda-inference-yolox-demo-Saad"><img src="assets/repo-gallery/barracuda-inference-yolox-demo-saad.png" width="220" alt="A sample interface outlines a cat and houseplant in a still image above a confidence slider."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
