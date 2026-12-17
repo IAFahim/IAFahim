@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-04 Asia/Dhaka -->
+<!-- date: 2023-07-05 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="A rounded glass prototype panel shows a compass and a highlighted right-side touch control."></a>
+  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="Two waveform clip stacks share one bench speaker, representing Bangla and English playback groups."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
