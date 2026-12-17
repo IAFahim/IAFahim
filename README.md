@@ -1,7 +1,7 @@
 <!-- profile-progress-portrait:start -->
 ## From the workshop
 
-![A fictional craftsperson tests a shared brass comb for matching layouts; a reordered layout sits aside in a separate jig.](assets/progress-portrait.png)
+![A craftsperson fits a lintel to a Rajshahi courtyard house model below a coastal cottage and an Old Dhaka shophouse.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
