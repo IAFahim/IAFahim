@@ -5,12 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-10-28 Asia/Dhaka -->
+<!-- date: 2022-10-29 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="A floor-plan corner candidate found by inspecting a two-by-two binary tile"></a>
-  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="Right-aligned specification cover typography with clearer page margins"></a>
+  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="A cleaned building outline exported as rows of binary wall pixels"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A sparse homepage linking to its own requirements document and a shortcut tutorial"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
