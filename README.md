@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Ansid"><img src="assets/repo-gallery/ansid.png" width="220" alt="A miniature workbench sorts characters into early lexer categories and marks an error coordinate."></a>
+  <a href="https://github.com/IAFahim/UnitySystem"><img src="assets/repo-gallery/unitysystem.png" width="220" alt="A plain test mannequin on a scene grid is wired to a partially filled health bar, illustrating the Unity health component and UI binding."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
