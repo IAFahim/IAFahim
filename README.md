@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-08 Asia/Dhaka -->
+<!-- date: 2023-07-10 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A goal flag tops stacked wooden levels beside a fork leading to trays with one and three reward tokens."></a>
+  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A die marks a random draw on a reward curve that determines the reward card."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
