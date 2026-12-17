@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Emotion"><img src="assets/repo-gallery/emotion.png" width="220" alt="A toy mobile links two distinct groups of wooden pieces to one pivot, illustrating the refactor of short- and long-term models around a shared interface."></a>
+  <a href="https://github.com/IAFahim/UnitySystem"><img src="assets/repo-gallery/unitysystem.png" width="220" alt="A wooden metronome sits beside one ribbon of beats that bunch closer together after a rate switch, illustrating a mid-interval pacing change."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
