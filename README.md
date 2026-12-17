@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-12-24 Asia/Dhaka -->
+<!-- date: 2022-12-25 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="Rounded project lists and a PDF upload that reloads the current project"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A profile switch reveals a code for phone sync"></a>
+  <a href="https://github.com/IAFahim/CSE327"><img src="assets/repo-gallery/cse327.png" width="220" alt="A mobile camera scanner gives way to scrollable project cards"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
