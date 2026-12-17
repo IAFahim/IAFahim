@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-06-30 Asia/Dhaka -->
+<!-- date: 2023-07-03 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="A landscape phone on a workbench shows an unfinished compass and radar overlay with a short dotted motion path."></a>
+  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="Three cards for object labels, numbers, and directions connect to one speaker, illustrating pooled audio playback in a Unity test scene."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
