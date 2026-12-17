@@ -5,12 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-10-07 Asia/Dhaka -->
+<!-- date: 2022-10-09 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="Selected blue-gray pixels and the separated floor-plan output"></a>
-  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A bare browser page and empty application skeleton"></a>
+  <a href="https://github.com/IAFahim/public-apis"><img src="assets/repo-gallery/public-apis.png" width="220" alt="A proposed single Dog Facts listing removal, with the other listing left in place"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A browser starter card grid and the initial project package tooling"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
