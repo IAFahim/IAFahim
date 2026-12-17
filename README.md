@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-06-25 Asia/Dhaka -->
+<!-- date: 2023-06-28 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="A camera test view marks three toy objects with colored boxes beside two model cards, illustrating the Unity demo setup."></a>
+  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="A brass compass and webcam test jig represent the experimental Compass scene and webcam tooling."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
