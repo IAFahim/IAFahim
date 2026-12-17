@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-12-13 Asia/Dhaka -->
+<!-- date: 2022-12-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Unity_IronSource_Template"><img src="assets/repo-gallery/unity-ironsource-template.png" width="220" alt="A test fixture connecting local SQLite rows and typed Firestore documents"></a>
+  <a href="https://github.com/IAFahim/Unity_IronSource_Template"><img src="assets/repo-gallery/unity-ironsource-template.png" width="220" alt="An early Google sign-in prototype with its sample-screen callback"></a>
+  <a href="https://github.com/FahimKamal/Unity_IronSource_Mediation_Template"><img src="assets/repo-gallery/fahimkamal-unity-ironsource-mediation-template.png" width="220" alt="Proofreading the Android ad mediation guide for banners, interstitials and rewards"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
