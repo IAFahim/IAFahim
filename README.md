@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-08-26 Asia/Dhaka -->
+<!-- date: 2022-09-08 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/ESP32"><img src="assets/repo-gallery/esp32.png" width="220" alt="Removed the Morse-tree website directory from the ESP32 repository"></a>
+  <a href="https://github.com/IAFahim/cp_with_rust"><img src="assets/repo-gallery/cp-with-rust.png" width="220" alt="Added a Rust input template and a sorted-gap contest solution"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
