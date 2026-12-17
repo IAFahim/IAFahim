@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-09-07 Asia/Dhaka -->
+<!-- date: 2023-09-10 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A score status card and star feedback indicator."></a>
+  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A score panel with its sidebar and background separated."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
