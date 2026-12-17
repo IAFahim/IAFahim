@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-11-08 Asia/Dhaka -->
+<!-- date: 2022-11-11 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/CSVLevelGen"><img src="assets/repo-gallery/csv-level-gen.png" width="220" alt="Typed achievement groups organized into Collector level descriptions"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="First-time handle setup and a read-only view for established profiles"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
