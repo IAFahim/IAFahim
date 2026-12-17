@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-10-17 Asia/Dhaka -->
+<!-- date: 2022-10-26 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="A wall map with red endpoint marks from the four-way traversal experiment"></a>
+  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="Separate wall mask and empty visited grid, showing a four-neighbor boundary rule"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
