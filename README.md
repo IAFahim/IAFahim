@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-08-27 Asia/Dhaka -->
+<!-- date: 2023-08-28 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A faceted shoreline stone and rippling water sit before beach, field and forest skybox swatches."></a>
+  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A water cutaway fades from turquoise to navy beneath a pale foam crest, next to four color swatches."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
