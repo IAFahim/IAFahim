@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-18 Asia/Dhaka -->
+<!-- date: 2023-07-19 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A fish preview points to a selected fishing rod slot above a locked equipment slot."></a>
+  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="An item information card branches to separate lock, claim and range controls."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
