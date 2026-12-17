@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-12-17 Asia/Dhaka -->
+<!-- date: 2022-12-24 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="PDF reading highlights with hover markers and an unfinished multiple-choice quiz form"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="Rounded project lists and a PDF upload that reloads the current project"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
