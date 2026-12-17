@@ -5,12 +5,13 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-09-13 Asia/Dhaka -->
+<!-- date: 2022-09-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/cp_with_rust"><img src="assets/repo-gallery/cp-with-rust.png" width="220" alt="Added Rust contest solutions including an exercise bridging adjacent ratios"></a>
-  <a href="https://github.com/IAFahim/CSE-445-Project"><img src="assets/repo-gallery/cse-445-project.png" width="220" alt="Copyedited the data-set and classifier wording in the research README"></a>
+  <a href="https://github.com/IAFahim/dot-dash"><img src="assets/repo-gallery/dot-dash.png" width="220" alt="A maintenance card removed from an electronics workbench, representing removal of Renovate configuration."></a>
+  <a href="https://github.com/IAFahim/cp_with_rust"><img src="assets/repo-gallery/cp-with-rust.png" width="220" alt="An open notebook and network diagram showing the new README note on learning networking with Go."></a>
+  <a href="https://github.com/IAFahim/awesome-go"><img src="assets/repo-gallery/awesome-go.png" width="220" alt="A broken chain replaced by a video link, representing the repaired Games With Go tutorial link."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
