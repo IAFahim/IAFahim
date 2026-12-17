@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-15 Asia/Dhaka -->
+<!-- date: 2023-07-16 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A timer, a range gauge, and a custom logic circuit lead to an open reward chest."></a>
+  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A level card shows three counted reward tokens beside a separate claim track with a fixed stop."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
