@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-11 Asia/Dhaka -->
+<!-- date: 2023-07-13 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="Goal markers sit above single reward, multiple reward, and unlockable reward tiles."></a>
+  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A marked range card sits beside a reward card with an open padlock."></a>
+  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="A crossed-out template page gives way to a fresh README with a single heading."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
