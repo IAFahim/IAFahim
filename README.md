@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-03-07 Asia/Dhaka -->
+<!-- date: 2023-04-11 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/UnitySystem"><img src="assets/repo-gallery/unitysystem.png" width="220" alt="A toy health inspector sits beside a detached translucent status panel over empty component sockets, illustrating validation changes and unfinished status scaffolding."></a>
+  <a href="https://github.com/IAFahim/UnitySystem"><img src="assets/repo-gallery/unitysystem.png" width="220" alt="A game health meter falls below a dashed threshold and lights one linked indicator, illustrating the threshold callback."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
