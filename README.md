@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/UnitySystem"><img src="assets/repo-gallery/unitysystem.png" width="220" alt="A stopwatch and two strings of clay-colored dots at different spacings illustrate an early normal-speed and slow-motion timing experiment."></a>
+  <a href="https://github.com/IAFahim/Emotion"><img src="assets/repo-gallery/emotion.png" width="220" alt="A toy mobile links two distinct groups of wooden pieces to one pivot, illustrating the refactor of short- and long-term models around a shared interface."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
