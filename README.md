@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-05-22 Asia/Dhaka -->
+<!-- date: 2023-06-25 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/novalabs-toolkit"><img src="assets/repo-gallery/novalabs-toolkit.png" width="220" alt="A slim blue toolbar frames an early toolkit page with two blank cards and a shortcut linked to its source repository."></a>
+  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="A camera test view marks three toy objects with colored boxes beside two model cards, illustrating the Unity demo setup."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
