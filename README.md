@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-05-19 Asia/Dhaka -->
+<!-- date: 2023-05-22 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/InstaPy/InstaPy"><img src="assets/repo-gallery/instapy.png" width="220" alt="An editing board marks two uppercase P corrections in the InstaPy README table of contents."></a>
+  <a href="https://github.com/IAFahim/novalabs-toolkit"><img src="assets/repo-gallery/novalabs-toolkit.png" width="220" alt="A slim blue toolbar frames an early toolkit page with two blank cards and a shortcut linked to its source repository."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
