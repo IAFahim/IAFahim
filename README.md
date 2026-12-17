@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-10-05 Asia/Dhaka -->
+<!-- date: 2022-10-06 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="A vertical pixel heat map, eight-direction test compass, and experimental HTML tile"></a>
+  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="A refreshed boxes test image for the floor plan pixel scanner"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
