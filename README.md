@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-03-06 Asia/Dhaka -->
+<!-- date: 2023-03-07 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/DUMM"><img src="assets/repo-gallery/dumm.png" width="220" alt="Paper messages passing through an experimental Deno request and response chute"></a>
+  <a href="https://github.com/IAFahim/DUMM"><img src="assets/repo-gallery/dumm.png" width="220" alt="Two paper messages taking separate routes through an Oak handler experiment"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
