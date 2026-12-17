@@ -9,10 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Ansid"><img src="assets/repo-gallery/ansid.png" width="220" alt="Keyword and operator tiles line a lexer proof beside a ruler marking an error column."></a>
-  <a href="https://github.com/IAFahim/UnitySystem"><img src="assets/repo-gallery/unitysystem.png" width="220" alt="Three HUD buttons move outward from a central control along marked paths, illustrating simpler sliding controls."></a>
-  <a href="https://github.com/WooshiiDev/HierarchyDecorator"><img src="assets/repo-gallery/hierarchydecorator.png" width="220" alt="A proofreader inserts the missing r in the Hierarchy Decorator README beside a small printed object tree."></a>
-  <a href="https://github.com/ltmx/Unity.mathx"><img src="assets/repo-gallery/unity-mathx.png" width="220" alt="A red pencil corrects the New Methods heading in a math reference book beside a printed vector diagram."></a>
+  <a href="https://github.com/IAFahim/Ansid"><img src="assets/repo-gallery/ansid.png" width="220" alt="A miniature syntax-test jig compares a matched pair of parentheses with a second expression missing its closing parenthesis."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
