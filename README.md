@@ -5,13 +5,13 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-09-16 Asia/Dhaka -->
+<!-- date: 2022-09-17 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/iafahim.github.io"><img src="assets/repo-gallery/iafahim-github-io.png" width="220" alt="The unchanged personal site beside a removed dependency-update settings card."></a>
-  <a href="https://github.com/IAFahim/attendance"><img src="assets/repo-gallery/attendance.png" width="220" alt="The attendance project’s dependency maintenance: updated Jest types and removed automation settings."></a>
-  <a href="https://github.com/IAFahim/websocket_go_practice"><img src="assets/repo-gallery/websocket-go-practice.png" width="220" alt="The initial Go HTTP server, home route, handler and page template before websocket support."></a>
+  <a href="https://github.com/IAFahim/CP_after_6th_sem"><img src="assets/repo-gallery/cp-after-6th-sem.png" width="220" alt="Go contest practice: an updated input/output template and new solver exercises."></a>
+  <a href="https://github.com/IAFahim/iafahim.github.io"><img src="assets/repo-gallery/iafahim-github-io.png" width="220" alt="An unchanged PlantUML schema diagram with cached rendering enabled."></a>
+  <a href="https://github.com/IAFahim/websocket_go_practice"><img src="assets/repo-gallery/websocket-go-practice.png" width="220" alt="The first WebSocket endpoint returns a connection response and the README gains a schematic."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
