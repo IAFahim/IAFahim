@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2021-08-14 Asia/Dhaka -->
+<!-- date: 2021-10-06 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Stackkkkkk"><img src="assets/repo-gallery/stackkkkkk.png" width="220" alt="Tiles entering and leaving the top of a tray illustrate Java Stack method edits"></a>
+  <a href="https://github.com/IAFahim/UNI-2021-fall-NSU"><img src="assets/repo-gallery/uni-2021-fall-nsu.png" width="220" alt="An untitled tabbed binder illustrates the new README for organizing semester notes and links"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
