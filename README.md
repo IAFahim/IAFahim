@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-10-14 Asia/Dhaka -->
+<!-- date: 2022-10-15 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="Thresholding dark wall pixels and forming a new wall matrix"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A browser PDF page fitted to the reading pane, with a toolbar and page thumbnails"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
