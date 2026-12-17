@@ -1,7 +1,7 @@
 <!-- profile-progress-portrait:start -->
 ## From the workshop
 
-![Workshop painting of the Surma Veranda prototype in review, three reference drawings, a rooftop benchmark grid, and simpler game models.](assets/progress-portrait.png)
+![Workshop painting of the Surma Veranda prototype in review, focusing on refitted louvers, a seated handle, and comparing the sheltered stair against its drawing.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
