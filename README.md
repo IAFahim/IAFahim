@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-10-26 Asia/Dhaka -->
+<!-- date: 2022-10-27 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="Separate wall mask and empty visited grid, showing a four-neighbor boundary rule"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A requirements specification cover with four new sections on the project homepage"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
