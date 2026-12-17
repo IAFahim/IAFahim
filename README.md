@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-12-01 Asia/Dhaka -->
+<!-- date: 2022-12-03 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="Project form submission and group creation connect to separate data records"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="The profile organizes projects, groups, and reading materials under new data tables"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
