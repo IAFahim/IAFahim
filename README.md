@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-08-22 Asia/Dhaka -->
+<!-- date: 2022-08-26 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/iafahim.github.io"><img src="assets/repo-gallery/iafahim-github-io.png" width="220" alt="Added a work-in-progress notice to the project README"></a>
+  <a href="https://github.com/IAFahim/ESP32"><img src="assets/repo-gallery/esp32.png" width="220" alt="Removed the Morse-tree website directory from the ESP32 repository"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
