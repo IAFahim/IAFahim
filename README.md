@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-02-01 Asia/Dhaka -->
+<!-- date: 2023-02-03 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/UnitySQLiteAsync"><img src="assets/repo-gallery/unitysqliteasync.png" width="220" alt="A revised handbook shows documented default values and optional dictionary use."></a>
+  <a href="https://github.com/IAFahim/UnitySQLiteAsync"><img src="assets/repo-gallery/unitysqliteasync.png" width="220" alt="A loupe and bookmark show clarified documentation on retrieving a value by its key."></a>
+  <a href="https://github.com/IAFahim/em86r"><img src="assets/repo-gallery/em86r.png" width="220" alt="Early Rust WebAssembly exports experiment with arithmetic, echoing text, and transforming a move prefix."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
