@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2021-07-25 Asia/Dhaka -->
+<!-- date: 2021-08-09 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/CP_after_4th_sem"><img src="assets/repo-gallery/cp-after-4th-sem.png" width="220" alt="Five tiles symbolize the added value in a contributed coding test input"></a>
+  <a href="https://github.com/IAFahim/Stackkkkkk"><img src="assets/repo-gallery/stackkkkkk.png" width="220" alt="A pinned thumbnail illustrates adding an image to the stack repository README"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
