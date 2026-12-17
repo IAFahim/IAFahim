@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-09-11 Asia/Dhaka -->
+<!-- date: 2022-09-13 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/cp_with_rust"><img src="assets/repo-gallery/cp-with-rust.png" width="220" alt="Added a Rust file-input template and a uniform-parity exercise"></a>
+  <a href="https://github.com/IAFahim/cp_with_rust"><img src="assets/repo-gallery/cp-with-rust.png" width="220" alt="Added Rust contest solutions including an exercise bridging adjacent ratios"></a>
+  <a href="https://github.com/IAFahim/CSE-445-Project"><img src="assets/repo-gallery/cse-445-project.png" width="220" alt="Copyedited the data-set and classifier wording in the research README"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
