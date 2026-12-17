@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-11-04 Asia/Dhaka -->
+<!-- date: 2022-11-05 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="Navigation polish: clickable Learn menu rows and a mobile drawer closing after navigation"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="Signed-out specification and a separate signed-in read-only profile view"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
