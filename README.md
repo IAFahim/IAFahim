@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-01-31 Asia/Dhaka -->
+<!-- date: 2023-02-01 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/UnitySQLiteAsync"><img src="assets/repo-gallery/unitysqliteasync.png" width="220" alt="The toy car is a typed record for an async SQLite key-value store with an optional dictionary."></a>
+  <a href="https://github.com/IAFahim/UnitySQLiteAsync"><img src="assets/repo-gallery/unitysqliteasync.png" width="220" alt="A revised handbook shows documented default values and optional dictionary use."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
