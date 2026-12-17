@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-08-31 Asia/Dhaka -->
+<!-- date: 2023-09-06 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A modular block slots into a tracing sheet with three linked state nodes."></a>
+  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="Three cube poses show rotation keyframes and a neutral axis lock control."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
