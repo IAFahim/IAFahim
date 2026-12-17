@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-08-11 Asia/Dhaka -->
+<!-- date: 2022-08-18 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/iafahim.github.io"><img src="assets/repo-gallery/iafahim-github-io.png" width="220" alt="The profile name field accepts a wider range of names"></a>
+  <a href="https://github.com/IAFahim/CSE225"><img src="assets/repo-gallery/cse225.png" width="220" alt="Removed obsolete assignment videos from the course README"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
