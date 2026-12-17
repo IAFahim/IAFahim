@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-10 Asia/Dhaka -->
+<!-- date: 2023-07-11 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A die marks a random draw on a reward curve that determines the reward card."></a>
+  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="Goal markers sit above single reward, multiple reward, and unlockable reward tiles."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
