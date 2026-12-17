@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2021-10-06 Asia/Dhaka -->
+<!-- date: 2021-10-07 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/UNI-2021-fall-NSU"><img src="assets/repo-gallery/uni-2021-fall-nsu.png" width="220" alt="An untitled tabbed binder illustrates the new README for organizing semester notes and links"></a>
+  <a href="https://github.com/IAFahim/UNI-2021-fall-NSU"><img src="assets/repo-gallery/uni-2021-fall-nsu.png" width="220" alt="A timetable linked to two notebooks illustrates organizing course materials"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
