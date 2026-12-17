@@ -5,12 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-10-29 Asia/Dhaka -->
+<!-- date: 2022-10-31 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="A cleaned building outline exported as rows of binary wall pixels"></a>
-  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A sparse homepage linking to its own requirements document and a shortcut tutorial"></a>
+  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="A floor-plan input specification and clockwise list of turn vertices"></a>
+  <a href="https://github.com/IAFahim/ThreeFloorPlan"><img src="assets/repo-gallery/three-floor-plan.png" width="220" alt="The first 3D demo: a flat-topped red L-shaped polygon extruded on a grid"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
