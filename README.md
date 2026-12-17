@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-08-01 Asia/Dhaka -->
+<!-- date: 2023-08-02 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A neutral test scene and project panels represent the initial Unity project setup."></a>
-  <a href="https://github.com/IAFahim/PDollar-Unity"><img src="assets/repo-gallery/pdollar-unity.png" width="220" alt="A pen traces a gesture on a file beside a small globe dependency tile."></a>
+  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="Three separate schematic layers sit beside a small model boat on a blue scene tile."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
