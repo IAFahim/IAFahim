@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-02-16 Asia/Dhaka -->
+<!-- date: 2023-02-17 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/let_me"><img src="assets/repo-gallery/let-me.png" width="220" alt="A JSON-shaped document fits into a typed Rust data slot"></a>
+  <a href="https://github.com/IAFahim/let_me"><img src="assets/repo-gallery/let-me.png" width="220" alt="Nested cards represent recursive Rust component data"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
