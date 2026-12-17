@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-11-17 Asia/Dhaka -->
+<!-- date: 2022-11-20 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/ACM"><img src="assets/repo-gallery/acm.png" width="220" alt="A test file loses its duplicate extension and gains one line"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A profile folder routes to one blank project-view placeholder"></a>
+  <a href="https://github.com/IAFahim/data_visualization_three"><img src="assets/repo-gallery/data-visualization-three.png" width="220" alt="The initial Next app starter page before adding a 3D canvas"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
