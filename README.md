@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-07-22 Asia/Dhaka -->
+<!-- date: 2022-07-25 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/uni"><img src="assets/repo-gallery/uni.png" width="220" alt="uni: the README badge display width decreases from 64 to 48 pixels"></a>
+  <a href="https://github.com/IAFahim/uni"><img src="assets/repo-gallery/uni.png" width="220" alt="uni: README contributor credits revised"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
