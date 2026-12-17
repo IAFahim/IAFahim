@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-12-30 Asia/Dhaka -->
+<!-- date: 2022-12-31 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/give_lot_of_views_to_mos"><img src="assets/repo-gallery/give-lot-of-views-to-mos.png" width="220" alt="A metronome and mechanical counter illustrate the day's Rust timer work."></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="One configuration card lifted from the automation tray marks the removal of a Renovate config."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
