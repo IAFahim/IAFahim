@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2021-08-09 Asia/Dhaka -->
+<!-- date: 2021-08-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Stackkkkkk"><img src="assets/repo-gallery/stackkkkkk.png" width="220" alt="A pinned thumbnail illustrates adding an image to the stack repository README"></a>
+  <a href="https://github.com/IAFahim/Stackkkkkk"><img src="assets/repo-gallery/stackkkkkk.png" width="220" alt="Tiles entering and leaving the top of a tray illustrate Java Stack method edits"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
