@@ -1,7 +1,7 @@
 <!-- profile-progress-portrait:start -->
 ## From the workshop
 
-![Workshop illustration of a draft Bangladeshi do-chala game asset, its detached hinge, and lower-detail studies beside a book of early project history.](assets/progress-portrait.png)
+![Workshop painting of an Old Dhaka shophouse model, three orthographic studies, a grid of miniature rooftops, and a rural do-chala model.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
