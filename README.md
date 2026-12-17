@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-01-27 Asia/Dhaka -->
+<!-- date: 2022-01-31 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/UNI-2022-Spring-NSU"><img src="assets/repo-gallery/uni-2022-spring-nsu.png" width="220" alt="A new semester binder and hourglass illustrate the initial README about fleeting time"></a>
+  <a href="https://github.com/IAFahim/note"><img src="assets/repo-gallery/note.png" width="220" alt="An open pocket notebook with a red bookmark illustrates the first short challenge note"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
