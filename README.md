@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-01-31 Asia/Dhaka -->
+<!-- date: 2022-02-09 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/note"><img src="assets/repo-gallery/note.png" width="220" alt="An open pocket notebook with a red bookmark illustrates the first short challenge note"></a>
+  <a href="https://github.com/IAFahim/CP_after_4th_sem"><img src="assets/repo-gallery/cp_after_4th_sem.png" width="220" alt="A proofreading pencil illustrates correcting one typo in the coding README"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
