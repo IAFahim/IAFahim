@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-09-21 Asia/Dhaka -->
+<!-- date: 2022-09-23 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/cp_with_cs"><img src="assets/repo-gallery/cp-with-cs.png" width="220" alt="A C# console and rows of colored tiles illustrate the first contest exercise, which checks whether groups stay together"></a>
+  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="An early Rust command line project reads a line from a text file and prints it to the console"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
