@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-25 Asia/Dhaka -->
+<!-- date: 2023-07-26 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="Separate prototype storefront, fishing rod preview and selection indicator panels."></a>
+  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="Four organized folders sit beside a fishing rod interface with prototype controls."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
