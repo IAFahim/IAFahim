@@ -5,13 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-02-05 Asia/Dhaka -->
+<!-- date: 2023-02-07 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/MosTac"><img src="assets/repo-gallery/mostac.png" width="220" alt="A blank grid and console cursor represent the first C Sharp project skeleton."></a>
-  <a href="https://github.com/IAFahim/personality"><img src="assets/repo-gallery/personality.png" width="220" alt="Refiled terrain samples represent a namespace move and tile type rename."></a>
-  <a href="https://github.com/IAFahim/The_World_of_Mos"><img src="assets/repo-gallery/the-world-of-mos.png" width="220" alt="A platform and jump arc represent the new Unity movement, sprite flip and jump prototype."></a>
+  <a href="https://github.com/IAFahim/IAFahim"><img src="assets/repo-gallery/iafahim.png" width="220" alt="Abstract profile cards show the manually updated thumbnail and tool highlights."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
