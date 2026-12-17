@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-11-13 Asia/Dhaka -->
+<!-- date: 2022-11-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="Profile and project-search prototype with a placeholder autocomplete result"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="The same profile interface adapts to desktop and phone with shared saved state"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
