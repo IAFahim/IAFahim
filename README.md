@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Emotion"><img src="assets/repo-gallery/emotion.png" width="220" alt="Two decaying simulation channels feeding a single combined gauge"></a>
+  <a href="https://github.com/IAFahim/Ansid"><img src="assets/repo-gallery/ansid.png" width="220" alt="A simple Java console starter next to a packaged JAR"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
