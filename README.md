@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-21 Asia/Dhaka -->
+<!-- date: 2023-07-22 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="Two checked conditions feed a gauge with a highlighted range and open a goal gate."></a>
+  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A value range and reward curve feed a single preset card listing three currency types."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
