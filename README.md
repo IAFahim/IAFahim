@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-02-17 Asia/Dhaka -->
+<!-- date: 2023-02-19 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/let_me"><img src="assets/repo-gallery/let-me.png" width="220" alt="Nested cards represent recursive Rust component data"></a>
+  <a href="https://github.com/IAFahim/str"><img src="assets/repo-gallery/str.png" width="220" alt="An early routing frame with an empty settings drawer"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
