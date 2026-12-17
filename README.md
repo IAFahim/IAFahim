@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2021-12-09 Asia/Dhaka -->
+<!-- date: 2021-12-12 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/UNI-2021-fall-NSU"><img src="assets/repo-gallery/uni-2021-fall-nsu.png" width="220" alt="An abstract picture being replaced illustrates the semester README visual reference update"></a>
+  <a href="https://github.com/IAFahim/ProblemSolversToolKit"><img src="assets/repo-gallery/problemsolverstoolkit.png" width="220" alt="A toolbox shedding three settings cards illustrates removing project-local IDE settings files"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
