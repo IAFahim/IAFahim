@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/duckDBTest"><img src="assets/repo-gallery/duckdbtest.png" width="220" alt="An abstract CSV sheet feeds a small tabulator that prints result rows, illustrating the local DuckDB query example."></a>
+  <a href="https://github.com/IAFahim/UnitySystem"><img src="assets/repo-gallery/unitysystem.png" width="220" alt="A stopwatch and two strings of clay-colored dots at different spacings illustrate an early normal-speed and slow-motion timing experiment."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
