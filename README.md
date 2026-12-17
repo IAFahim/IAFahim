@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Ansid"><img src="assets/repo-gallery/ansid.png" width="220" alt="A miniature syntax-test jig compares a matched pair of parentheses with a second expression missing its closing parenthesis."></a>
+  <a href="https://github.com/IAFahim/duckDBTest"><img src="assets/repo-gallery/duckdbtest.png" width="220" alt="An abstract CSV sheet feeds a small tabulator that prints result rows, illustrating the local DuckDB query example."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
