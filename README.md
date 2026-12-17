@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-07-31 Asia/Dhaka -->
+<!-- date: 2022-08-04 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/iafahim.github.io"><img src="assets/repo-gallery/iafahim-github-io.png" width="220" alt="iafahim.github.io: added the MIT license, contributor guide, and code of conduct"></a>
+  <a href="https://github.com/IAFahim/uni"><img src="assets/repo-gallery/uni.png" width="220" alt="University notes move to a new repository"></a>
+  <a href="https://github.com/IAFahim/iafahim.github.io"><img src="assets/repo-gallery/iafahim-github-io.png" width="220" alt="Two README links point to the site root"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
