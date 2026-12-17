@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2021-10-10 Asia/Dhaka -->
+<!-- date: 2021-10-27 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/UNI-2021-fall-NSU"><img src="assets/repo-gallery/uni-2021-fall-nsu.png" width="220" alt="Two restored links on notebook tabs depict revised source links for two courses"></a>
+  <a href="https://github.com/IAFahim/CSE231"><img src="assets/repo-gallery/cse231.png" width="220" alt="A bug-report checklist and sealed paper illustrate adding the issue template and license"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
