@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-08-09 Asia/Dhaka -->
+<!-- date: 2023-08-10 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/CardTrinity"><img src="assets/repo-gallery/cardtrinity.png" width="220" alt="Three prototype card materials rest on a modeled wooden table."></a>
+  <a href="https://github.com/IAFahim/CardTrinity"><img src="assets/repo-gallery/cardtrinity.png" width="220" alt="An abstract card rotates above a turntable in a prototype display scene."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
