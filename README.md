@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-13 Asia/Dhaka -->
+<!-- date: 2023-07-15 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A marked range card sits beside a reward card with an open padlock."></a>
-  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="A crossed-out template page gives way to a fresh README with a single heading."></a>
+  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A timer, a range gauge, and a custom logic circuit lead to an open reward chest."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
