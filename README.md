@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2021-06-13 Asia/Dhaka -->
+<!-- date: 2021-07-25 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/PythonsProblemSolving"><img src="assets/repo-gallery/pythonsproblemsolving.png" width="220" alt="PythonsProblemSolving: added beginner Python exercises for parity, sorting and arithmetic"></a>
+  <a href="https://github.com/IAFahim/CP_after_4th_sem"><img src="assets/repo-gallery/cp-after-4th-sem.png" width="220" alt="Five tiles symbolize the added value in a contributed coding test input"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
