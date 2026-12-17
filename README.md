@@ -1,7 +1,7 @@
 <!-- profile-progress-portrait:start -->
 ## From the workshop
 
-![Workshop painting of the Surma Veranda prototype in review, focusing on refitted louvers, a seated handle, and comparing the sheltered stair against its drawing.](assets/progress-portrait.png)
+![A Kadamtala character steps out of two pencil animation sheets, wearing the shadow-free outfit from the published right-facing walk.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
