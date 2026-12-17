@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-08-19 Asia/Dhaka -->
+<!-- date: 2022-08-22 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/dot-dash"><img src="assets/repo-gallery/dot-dash.png" width="220" alt="Corrected the link to the existing ESP32 demo video"></a>
+  <a href="https://github.com/IAFahim/iafahim.github.io"><img src="assets/repo-gallery/iafahim-github-io.png" width="220" alt="Added a work-in-progress notice to the project README"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
