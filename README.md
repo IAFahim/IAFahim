@@ -1,7 +1,7 @@
 <!-- profile-progress-portrait:start -->
 ## From the workshop
 
-![Surma Veranda is an in-review scale model on an architect's worktable, with steps being measured and a grid of repeated buildings behind it.](assets/progress-portrait.png)
+![A fictional craftsperson tests a shared brass comb for matching layouts; a reordered layout sits aside in a separate jig.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
