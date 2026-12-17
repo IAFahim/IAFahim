@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-09-28 Asia/Dhaka -->
+<!-- date: 2022-09-30 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="Color groups and guides on two axes illustrate the scanner’s first color segmentation"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A starter documentation sheet and an ignore checklist for the newly initialized repository"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
