@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-10-06 Asia/Dhaka -->
+<!-- date: 2022-10-07 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="A refreshed boxes test image for the floor plan pixel scanner"></a>
+  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="Selected blue-gray pixels and the separated floor-plan output"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A bare browser page and empty application skeleton"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
