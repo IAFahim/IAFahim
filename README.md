@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-07 Asia/Dhaka -->
+<!-- date: 2023-07-08 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="Three speakers illustrate left, middle and right audio cues around a small compass."></a>
+  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A goal flag tops stacked wooden levels beside a fork leading to trays with one and three reward tokens."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
