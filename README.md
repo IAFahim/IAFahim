@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/GameSwitch"><img src="assets/repo-gallery/gameswitch.png" width="220" alt="A small Unity 2D editor stage and its separate DocFX publishing book"></a>
+  <a href="https://github.com/IAFahim/Emotion"><img src="assets/repo-gallery/emotion.png" width="220" alt="Two decaying simulation channels feeding a single combined gauge"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
