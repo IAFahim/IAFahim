@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-09-24 Asia/Dhaka -->
+<!-- date: 2022-09-25 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="A plan on a pixel grid illustrates tolerance-based scanning for horizontal wall runs"></a>
-  <a href="https://github.com/IAFahim/node_basic_practice"><img src="assets/repo-gallery/node-basic-practice.png" width="220" alt="An empty slot in a Node workshop tray represents removal of the automated dependency-update configuration"></a>
+  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="A modular pixel scanner shows horizontal runs, cumulative vertical counts, and a tiny experimental HTML output tile"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
