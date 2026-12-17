@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/DUMM"><img src="assets/repo-gallery/dumm.png" width="220" alt="Two paper messages taking separate routes through an Oak handler experiment"></a>
+  <a href="https://github.com/IAFahim/GameSwitch"><img src="assets/repo-gallery/gameswitch.png" width="220" alt="A small Unity 2D editor stage and its separate DocFX publishing book"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
