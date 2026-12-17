@@ -5,13 +5,13 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-09-14 Asia/Dhaka -->
+<!-- date: 2022-09-16 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/dot-dash"><img src="assets/repo-gallery/dot-dash.png" width="220" alt="A maintenance card removed from an electronics workbench, representing removal of Renovate configuration."></a>
-  <a href="https://github.com/IAFahim/cp_with_rust"><img src="assets/repo-gallery/cp-with-rust.png" width="220" alt="An open notebook and network diagram showing the new README note on learning networking with Go."></a>
-  <a href="https://github.com/IAFahim/awesome-go"><img src="assets/repo-gallery/awesome-go.png" width="220" alt="A broken chain replaced by a video link, representing the repaired Games With Go tutorial link."></a>
+  <a href="https://github.com/IAFahim/iafahim.github.io"><img src="assets/repo-gallery/iafahim-github-io.png" width="220" alt="The unchanged personal site beside a removed dependency-update settings card."></a>
+  <a href="https://github.com/IAFahim/attendance"><img src="assets/repo-gallery/attendance.png" width="220" alt="The attendance project’s dependency maintenance: updated Jest types and removed automation settings."></a>
+  <a href="https://github.com/IAFahim/websocket_go_practice"><img src="assets/repo-gallery/websocket-go-practice.png" width="220" alt="The initial Go HTTP server, home route, handler and page template before websocket support."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
