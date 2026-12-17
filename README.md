@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-10-27 Asia/Dhaka -->
+<!-- date: 2022-10-28 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="A requirements specification cover with four new sections on the project homepage"></a>
+  <a href="https://github.com/IAFahim/floor_plan"><img src="assets/repo-gallery/floor-plan.png" width="220" alt="A floor-plan corner candidate found by inspecting a two-by-two binary tile"></a>
+  <a href="https://github.com/IAFahim/nsu-read"><img src="assets/repo-gallery/nsu-read.png" width="220" alt="Right-aligned specification cover typography with clearer page margins"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
