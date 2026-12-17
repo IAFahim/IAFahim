@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/UnitySystem"><img src="assets/repo-gallery/unitysystem.png" width="220" alt="A wooden metronome sits beside one ribbon of beats that bunch closer together after a rate switch, illustrating a mid-interval pacing change."></a>
+  <a href="https://github.com/IAFahim/UnitySystem"><img src="assets/repo-gallery/unitysystem.png" width="220" alt="A toy health inspector sits beside a detached translucent status panel over empty component sockets, illustrating validation changes and unfinished status scaffolding."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
