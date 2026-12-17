@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-12-12 Asia/Dhaka -->
+<!-- date: 2022-12-13 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Unity_IronSource_Template"><img src="assets/repo-gallery/unity-ironsource-template.png" width="220" alt="Local database manager refactor, tentative cloud wiring and Android dependencies"></a>
+  <a href="https://github.com/IAFahim/Unity_IronSource_Template"><img src="assets/repo-gallery/unity-ironsource-template.png" width="220" alt="A test fixture connecting local SQLite rows and typed Firestore documents"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
