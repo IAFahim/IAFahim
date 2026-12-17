@@ -1,7 +1,7 @@
 <!-- profile-progress-portrait:start -->
 ## From the workshop
 
-![A Kadamtala character steps out of two pencil animation sheets, wearing the shadow-free outfit from the published right-facing walk.](assets/progress-portrait.png)
+![Surma Veranda is an in-review scale model on an architect's worktable, with steps being measured and a grid of repeated buildings behind it.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
