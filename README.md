@@ -5,13 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-09-17 Asia/Dhaka -->
+<!-- date: 2022-09-18 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/CP_after_6th_sem"><img src="assets/repo-gallery/cp-after-6th-sem.png" width="220" alt="Go contest practice: an updated input/output template and new solver exercises."></a>
-  <a href="https://github.com/IAFahim/iafahim.github.io"><img src="assets/repo-gallery/iafahim-github-io.png" width="220" alt="An unchanged PlantUML schema diagram with cached rendering enabled."></a>
-  <a href="https://github.com/IAFahim/websocket_go_practice"><img src="assets/repo-gallery/websocket-go-practice.png" width="220" alt="The first WebSocket endpoint returns a connection response and the README gains a schematic."></a>
+  <a href="https://github.com/IAFahim/IAFahim"><img src="assets/repo-gallery/iafahim.png" width="220" alt="An illustrated workshop board for the first public profile README, with a banner and reusable skills and project sections"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
