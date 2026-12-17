@@ -1,7 +1,7 @@
 <!-- profile-progress-portrait:start -->
 ## From the workshop
 
-![Workshop painting of an Old Dhaka shophouse model, three orthographic studies, a grid of miniature rooftops, and a rural do-chala model.](assets/progress-portrait.png)
+![Workshop painting of the Surma Veranda prototype in review, three reference drawings, a rooftop benchmark grid, and simpler game models.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
