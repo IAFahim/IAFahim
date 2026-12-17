@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-06-28 Asia/Dhaka -->
+<!-- date: 2022-07-03 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/insertion_sort_in_every_programming_languages_i_know"><img src="assets/repo-gallery/insertion-sort-in-every-programming-languages-i-know.png" width="220" alt="A replacement folder tab illustrates capitalizing the Java insertion sort filename"></a>
+  <a href="https://github.com/IAFahim/C-codes"><img src="assets/repo-gallery/c-codes.png" width="220" alt="C-codes: C syntax highlighting for the README example"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
