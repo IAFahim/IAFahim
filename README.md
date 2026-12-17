@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-22 Asia/Dhaka -->
+<!-- date: 2023-07-23 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A value range and reward curve feed a single preset card listing three currency types."></a>
+  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A selected fishing rod sits beside a mission checklist with coins and level tiles."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
