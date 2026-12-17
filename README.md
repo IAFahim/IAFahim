@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-08-04 Asia/Dhaka -->
+<!-- date: 2022-08-08 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/uni"><img src="assets/repo-gallery/uni.png" width="220" alt="University notes move to a new repository"></a>
-  <a href="https://github.com/IAFahim/iafahim.github.io"><img src="assets/repo-gallery/iafahim-github-io.png" width="220" alt="Two README links point to the site root"></a>
+  <a href="https://github.com/IAFahim/iafahim.github.io"><img src="assets/repo-gallery/iafahim-github-io.png" width="220" alt="The README badge points to the site root"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
