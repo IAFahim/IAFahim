@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/UnitySystem"><img src="assets/repo-gallery/unitysystem.png" width="220" alt="A plain test mannequin on a scene grid is wired to a partially filled health bar, illustrating the Unity health component and UI binding."></a>
+  <a href="https://github.com/IAFahim/Any2DMotion"><img src="assets/repo-gallery/any2dmotion.png" width="220" alt="A strip of filmed poses and a character reference card sit beside a draft drawing showing proposed joint placement for 2D animation."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
