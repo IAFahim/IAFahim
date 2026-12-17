@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Ansid"><img src="assets/repo-gallery/ansid.png" width="220" alt="A simple Java console starter next to a packaged JAR"></a>
+  <a href="https://github.com/IAFahim/Ansid"><img src="assets/repo-gallery/ansid.png" width="220" alt="A miniature workbench sorts characters into early lexer categories and marks an error coordinate."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
