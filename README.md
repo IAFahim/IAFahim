@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-02-13 Asia/Dhaka -->
+<!-- date: 2023-02-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/rust_tcp_chat"><img src="assets/repo-gallery/rust-tcp-chat.png" width="220" alt="Three messages connected to a local chat relay"></a>
+  <a href="https://github.com/IAFahim/rust_tcp_chat"><img src="assets/repo-gallery/rust-tcp-chat.png" width="220" alt="Chat relay sends the message to two peers without echoing it"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
