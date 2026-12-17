@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2022-09-18 Asia/Dhaka -->
+<!-- date: 2022-09-19 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/IAFahim"><img src="assets/repo-gallery/iafahim.png" width="220" alt="An illustrated workshop board for the first public profile README, with a banner and reusable skills and project sections"></a>
+  <a href="https://github.com/IAFahim/IAFahim"><img src="assets/repo-gallery/iafahim.png" width="220" alt="The profile’s centered landscape banner is linked to an external frame, illustrating the change to its hosted source"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
