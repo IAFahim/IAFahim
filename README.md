@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-07-24 Asia/Dhaka -->
+<!-- date: 2023-07-25 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="A red fish token sends a signal through a small relay to an open lock."></a>
+  <a href="https://github.com/IAFahim/Level"><img src="assets/repo-gallery/level.png" width="220" alt="Separate prototype storefront, fishing rod preview and selection indicator panels."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
