@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-08-06 Asia/Dhaka -->
+<!-- date: 2023-08-07 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A small model boat makes a curved wake beside a camera cue."></a>
+  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A water surface with test waves sits over a subdivided map grid."></a>
+  <a href="https://github.com/IAFahim/Boat-Blitz"><img src="assets/repo-gallery/boat-blitz.png" width="220" alt="A model boat floats in a clear test tank beside a separate steering wheel."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
