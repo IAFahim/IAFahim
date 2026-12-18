@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-02-05 Asia/Dhaka -->
+<!-- date: 2024-02-17 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/foxlabglobal/foundation"><img src="assets/repo-gallery/foundation.png" width="220" alt="The existing notification router gets a spelling correction and two unused menu settings are removed."></a>
+  <a href="https://github.com/Ali10555/OptimizedRopesAndCables"><img src="assets/repo-gallery/optimizedropesandcables.png" width="220" alt="The existing rope midpoint calculation reuses the same two endpoint positions."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
