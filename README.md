@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-12-20 Asia/Dhaka -->
+<!-- date: 2023-12-21 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Wheel"><img src="assets/repo-gallery/wheel.png" width="220" alt="A bronze radial menu opens a nested fan beside a Shift key."></a>
+  <a href="https://github.com/IAFahim/Wheel"><img src="assets/repo-gallery/wheel.png" width="220" alt="The radial menu shortcut changes from Shift+Q to Shift+X."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
