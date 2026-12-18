@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-09-18 Asia/Dhaka -->
+<!-- date: 2023-10-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Enemy-AI"><img src="assets/repo-gallery/enemy-ai.png" width="220" alt="A score meter crosses thresholds, lighting stars one at a time."></a>
-  <a href="https://github.com/Inspiaaa/UnityHFSM"><img src="assets/repo-gallery/unityhfsm.png" width="220" alt="An elapsed-time gate opens the path to the next state."></a>
+  <a href="https://github.com/IAFahim/foundation"><img src="assets/repo-gallery/foundation.png" width="220" alt="A persistent scene lantern beneath layered renderer and quality settings."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
