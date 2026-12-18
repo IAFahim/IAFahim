@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-02-17 Asia/Dhaka -->
+<!-- date: 2024-02-21 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/Ali10555/OptimizedRopesAndCables"><img src="assets/repo-gallery/optimizedropesandcables.png" width="220" alt="The existing rope midpoint calculation reuses the same two endpoint positions."></a>
+  <a href="https://github.com/ScaffoldLibrary/Schemas"><img src="assets/repo-gallery/schemas.png" width="220" alt="Nine existing README examples gain C# syntax highlighting."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
