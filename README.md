@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-01-16 Asia/Dhaka -->
+<!-- date: 2024-01-22 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/foxlabglobal/foundation"><img src="assets/repo-gallery/foundation.png" width="220" alt="Two optional editor drawers sit behind a removable guard while the main build path stays clear."></a>
+  <a href="https://github.com/foxlabglobal/foundation"><img src="assets/repo-gallery/foundation.png" width="220" alt="A README guide points to the package directory above five repository status tiles."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
