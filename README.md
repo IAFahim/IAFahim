@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-10-14 Asia/Dhaka -->
+<!-- date: 2023-10-16 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/foundation"><img src="assets/repo-gallery/foundation.png" width="220" alt="A persistent scene lantern beneath layered renderer and quality settings."></a>
+  <a href="https://github.com/IAFahim/foundation"><img src="assets/repo-gallery/foundation.png" width="220" alt="Three custom folder badges for scene assets, settings, and default assets."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
