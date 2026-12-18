@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2023-12-29 Asia/Dhaka -->
+<!-- date: 2023-12-30 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/Nickk888SAMP/RTSCameraController-Cinemachine"><img src="assets/repo-gallery/rtscameracontroller-cinemachine.png" width="220" alt="The demo selector checks a cube’s category tag before selecting it."></a>
+  <a href="https://github.com/Nickk888SAMP/RTSCameraController-Cinemachine"><img src="assets/repo-gallery/rtscameracontroller-cinemachine.png" width="220" alt="A camera and a separate compass represent the revised control code."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
