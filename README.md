@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-05-05 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/0485550b0b92cc6475029de950ae5224fe1869e7"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-05 · Metro-Hustle: Added heal-zone triggers and player health fields, then tested increasing the health value."></a>
+<!-- date: 2025-05-07 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/0f5699247051c81fa2096415972e35f6a9281522"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-07 · Metro-Hustle: Integrated starter menus, localization bundles and camera-independent controls into the test scene."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
