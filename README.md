@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-28 Asia/Dhaka -->
+<!-- date: 2024-09-29 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/7be2777cb723b916641598fade9a31b38e3e3ec1"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-28 · Eternally-Spiritbound: On-screen and off-screen target indicators and projectile prototype"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/6eb9990b8be988c0c6508b26f3debe12a69fafdb"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-29 · Eternally-Spiritbound: Separating the prototype’s attack logic, projectile behavior, and strategy"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
