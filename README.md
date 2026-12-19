@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-29 Asia/Dhaka -->
+<!-- date: 2024-08-31 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/f0cb9b6d3b4f39604bd031d7efaea0c51a9406b0"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-29 · Soul: configurable crop conversion tables, yield, and production timing"></a>
+<a href="https://github.com/IAFahim/Soul/commit/53cf8423e891ce65b7b9bb6107093881ecd03ac8"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-31 · Soul: seasonal shop listings and per-item price lookup"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
