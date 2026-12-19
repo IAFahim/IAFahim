@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-01-14 Asia/Dhaka -->
+<!-- date: 2025-01-15 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Periodic-Table/commit/70ce6cfebae27f5bf00fcdb1cb65131641632ca9"><img src="assets/repo-gallery/periodic-table.png" width="220" alt="2025-01-14 · Periodic-Table: Three timed dispensers depict configurable spawn windows for proton, neutron and electron prefabs."></a>
+<a href="https://github.com/IAFahim/Periodic-Table/commit/38aeba33f98bd8e22f2eb4ba359d4baa100e2a20"><img src="assets/repo-gallery/periodic-table.png" width="220" alt="2025-01-15 · Periodic-Table: A selected specimen and its counter depict the saved element selection and electron display."></a>
+<a href="https://github.com/IAFahim/Table/commit/2d31725fcc05770f1c6290504d94b0bda17d3847"><img src="assets/repo-gallery/table.png" width="220" alt="2025-01-15 · Table: A panel slides into place to depict the restored eased UI animation."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
