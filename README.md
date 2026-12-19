@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/acf108ba255a37a90d77a30794c441396952f61c"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-17 · Eternally-Spiritbound-RE · Prototype camera tracking, tween stop and music fade updates"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/e85e57cd0dbaaa2221193891e5d33a91aaca4290"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-18 · Eternally-Spiritbound-RE · Prototype documentation, systems, and map plan"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
