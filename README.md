@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-05 Asia/Dhaka -->
+<!-- date: 2024-09-06 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/9fcf4e41f01e23438eaedf4acd14f6ef7370c8f4"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-05 · Soul: farm selection camera and upgrade requirement highlighting"></a>
+<a href="https://github.com/IAFahim/Trello-Report/commit/7b09f781a38da34f5f9721dd5a19d2e259952c5f"><img src="assets/repo-gallery/trello-report.png" width="220" alt="2024-09-06 · Trello-Report: report settings, bug and feedback routes, and screenshot visibility"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/89d350f23f253603740d45f79c5ab8d179c96153"><img src="assets/repo-gallery/eternally-spiritbound.png" width="220" alt="2024-09-06 · Eternally-Spiritbound: initial Unity project and gameplay, general, and menu asset groups"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
