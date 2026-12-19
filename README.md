@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/c0bdd8be9fc1c937be740e85e6a40bf21b630a89"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Character facing mirrors left and right with movement"></a>
+  <a href="https://github.com/annulusgames/UnityProgressBar/pull/1"><img src="assets/repo-gallery/annulusgames-unityprogressbar.png" width="220" alt="Clicking the fill selects the entire progress bar in the scene editor"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
