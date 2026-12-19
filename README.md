@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-24 Asia/Dhaka -->
+<!-- date: 2024-11-26 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/cbb096ae2d6b80b071780d147b26b22bd4171457"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-24 · Eternally-Spiritbound: Resetting the render settings on waterfront materials"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/36257a9deadc79cdccc9a3229db13cdfe6caf969"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-26 · Eternally-Spiritbound: Separating the fictional game runtime into modules"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
