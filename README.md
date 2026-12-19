@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-04 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/748dac75918e1788034231bf6915ef7c5179f882"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-04 · Hold: Split eased movement into authored endpoints, group updates and an entity timer."></a>
+<!-- date: 2025-07-05 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/81e35a9f0ef4354c98dc62f1474962fcb553e50c"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-05 · Hold: Authored ordered movement stages with position waypoints, rotation, scale and per-step timing."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
