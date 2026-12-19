@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-10 Asia/Dhaka -->
+<!-- date: 2024-09-11 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/caac0f6f891b891fb1eaec2725dc744a3f235898"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-10 · Soul: seasonal shop updates, crop fixes, and growth timers"></a>
+<a href="https://github.com/IAFahim/Soul/commit/e5c391ffd4f462c0f2f2daa7147f59179da6aeb2"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-11 · Soul: Selected-building unlock and upgrade states"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
