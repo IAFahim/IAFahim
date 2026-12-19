@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-15 Asia/Dhaka -->
+<!-- date: 2024-10-16 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/da8f232008eb510f384a97159cf9578f1375c3a2"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-15 · Eternally-Spiritbound: Scene skyboxes and a target flash with a brief pause on damage"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/3e7d6cb887b52984825540d6c6a5ab36af805de0"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-16 · Eternally-Spiritbound: Prototype camera focus and control switching between boats"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
