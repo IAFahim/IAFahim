@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-27 Asia/Dhaka -->
+<!-- date: 2024-11-28 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/223d76f1903970169a226221d555d04633bf5b4c"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-27 · Eternally-Spiritbound: Prototype shield and health feedback feeding a popup prefab"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/a82ad7c09699cf33db58522aa73074740f1cfe43"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-28 · Eternally-Spiritbound: Camera-facing popups scale and return to a reusable pool"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
