@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-04 Asia/Dhaka -->
+<!-- date: 2024-10-05 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/590c76af0e24c5ddb68a377334cabf0021be3780"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-04 · Eternally-Spiritbound: Game item loading, interval ticker, and particle-trail experiment"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/e8c466a60e1acadf36afb88624e3a9fec9ffdb7c"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-05 · Eternally-Spiritbound: Heart toolkit integration, item storage initialization, and automatic coin and wood pickup"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
