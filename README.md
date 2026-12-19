@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-08 Asia/Dhaka -->
+<!-- date: 2024-09-09 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/5a5f15fdb8505f0b200c4504a8e1129114812ff4"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-08 · Soul: crop and egg count popups and progress indicator groundwork"></a>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/e29ab250c9dcffb22a13ce569624d1ceb4027c82"><img src="assets/repo-gallery/eternally-spiritbound.png" width="220" alt="2024-09-08 · Eternally-Spiritbound: basic scenes and Android build setup"></a>
+<a href="https://github.com/IAFahim/Soul/commit/c5fba6ca0db87dd5abcdf37baf24148f0a553b99"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-09 · Soul: seed capacity indicators, reward fixes, and audio settings"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
