@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/586d648b7e2f18433a613750f8e07321db69b033"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-06-04 · Eternally-Spiritbound-RE added Unity editor Asset Tabs"></a>
+<a href="https://github.com/IAFahim/GameStore/commit/4d1cbed8535c585954f05b4c2bdf0dfaf6af5f68"><img src="assets/repo-gallery/iafahim-gamestore.png" width="220" alt="2024-06-15 · GameStore: seeded genre data and expanded editing endpoints"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
