@@ -5,11 +5,13 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-03-16 Asia/Dhaka -->
+<!-- date: 2024-03-17 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/8fb7753dbfad69cf39c12cecd72fea4381e27126"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Early HomeLand ground tile grid, a reusable palette, and separate scene layers"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/486a99f9a51a5fd7a59b84fc9ae5365b43a457a4/Assets/_Root/Scripts/Controllers/Runtime/Main/MainCharacter.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Prototype input, character swapping, and behavior scaffolding"></a>
+  <a href="https://github.com/splitice/QuadTrees/pull/22"><img src="assets/repo-gallery/splitice-quadtrees.png" width="220" alt="Opened QuadTrees proposal to highlight one existing C# rectangle query example"></a>
+  <a href="https://github.com/bartofzo/NativeTrees/pull/6"><img src="assets/repo-gallery/bartofzo-nativetrees.png" width="220" alt="Opened NativeTrees proposal to highlight six existing C# octree examples"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
