@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-12-02 Asia/Dhaka -->
+<!-- date: 2024-12-03 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/2b650d429484e515c1672aac6d5d9ff3c4352590"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-12-02 · Eternally-Spiritbound: Quick item pickups wired into the village prototype"></a>
+<a href="https://github.com/IAFahim/Monster-game/commit/23c82ad2ef4f73f5d6d9c82e1ba0e703bb1b18b9"><img src="assets/repo-gallery/iafahim-monster-game.png" width="220" alt="2024-12-03 · Monster-game: Ghost companion prefab and player animation work"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
