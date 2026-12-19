@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-25 Asia/Dhaka -->
+<!-- date: 2024-09-26 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/5e07395bf0955ed9ca6085352709b918b2f62d75"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-25 · Eternally-Spiritbound: Boat stabilization and early in-game attack and damage scaffolding"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/a368657dc121b7db820c80b9c769854727cc4260"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-26 · Eternally-Spiritbound: Data initialization tests and game attack handling refinements"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
