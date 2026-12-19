@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/df4b5a8e6bc93723dc4cd3f59dcf39236ac2f328"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-13 · Eternally-Spiritbound-RE · Flask and book sprites added to the prototype"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/acf108ba255a37a90d77a30794c441396952f61c"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-17 · Eternally-Spiritbound-RE · Prototype camera tracking, tween stop and music fade updates"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
