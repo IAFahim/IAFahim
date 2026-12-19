@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-06 Asia/Dhaka -->
+<!-- date: 2024-10-07 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/2b69ab7a9c58950921c32433b0d0914a4985ac70"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-06 · Eternally-Spiritbound: Boat joystick, Addressables spawn, and camera provider"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/5250171013489c210d704b8622573db56620afe8"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-07 · Eternally-Spiritbound: Island assets, off-screen indicators, and boat context steering"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
