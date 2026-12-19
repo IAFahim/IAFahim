@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-03-05 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-03-06 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/code_force_python/commit/6219d842da41e036303503949a57ea4caf0f7933"><img src="assets/repo-gallery/code-force-python.png" width="220" alt="2025-03-05 (Asia/Dhaka) · code_force_python: Programming practice extracting a two-of-three vote rule and counting whole dominoes with integer division"></a>
+<a href="https://github.com/IAFahim/code_force_python/commit/193427999ab3d0f9a199285d85ee25e3e5aa657d"><img src="assets/repo-gallery/code-force-python.png" width="220" alt="2025-03-06 (Asia/Dhaka) · code_force_python: Programming exercises for a positive-score cutoff including ties and case-insensitive string comparison"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
