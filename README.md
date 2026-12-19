@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-07 Asia/Dhaka -->
+<!-- date: 2024-10-08 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/5250171013489c210d704b8622573db56620afe8"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-07 · Eternally-Spiritbound: Island assets, off-screen indicators, and boat context steering"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/9fcf272b5cf8e623743a11355dc3d285bb7cdb15"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-08 · Eternally-Spiritbound: Tap and hold interactables, pickups, and overlap detection"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
