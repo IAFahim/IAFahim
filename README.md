@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-16 Asia/Dhaka -->
+<!-- date: 2024-09-17 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/37b82c83b7b6b1e3a477edb885a980895891b1e9"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-16 · Soul: Seasonal buy-and-sell shop and farm weight and worker views"></a>
+<a href="https://github.com/IAFahim/Soul/commit/1277b00fc99604e47ba4f04355ca01f454a50620"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-17 · Soul: Selectable sawmill, tractor and upgrade-preview work"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
