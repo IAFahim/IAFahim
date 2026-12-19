@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-09 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/b7f7d2f7bd375c3518aa36320289842346fe10c3"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-09 · Hold: Routed idle, run, sprint and crouch to the animator with playback speeds."></a>
+<!-- date: 2025-07-10 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/7da3b64c4aaeeee976a63ebf9b0e23a9b59a6592"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-10 · Hold: Added input-driven ground movement, facing and early lateral swipe routing."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
