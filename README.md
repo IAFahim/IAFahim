@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-22 Asia/Dhaka -->
+<!-- date: 2024-09-23 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/1a24ac9d750407fedc4a425c60daf4c52177a831"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-22 · Eternally-Spiritbound: Boat smoothing and asset work, storage effects, and magnetic coin pickup"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/f60275facefee863e35000a9a6c22a7a90bd1cce"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-23 · Eternally-Spiritbound: QuickPickup handlers connect collectible items to inventory slots"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
