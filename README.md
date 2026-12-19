@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-02 Asia/Dhaka -->
+<!-- date: 2024-10-03 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/9721121959617f22409cb3691c530d4fa9b2e043"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-02 · Eternally-Spiritbound: Health dependencies, overlap queries, and modular game combat scaffolding"></a>
-<a href="https://github.com/IAFahim/OverlapSugar/commit/7502798f4367d5f6e121629f3a222ae9db1d0c84"><img src="assets/repo-gallery/iafahim-overlapsugar.png" width="220" alt="2024-10-02 · OverlapSugar: Attempt to limit overlap gizmo drawing to the Unity Editor in an unmerged pull request"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/9c0e8482252c57ec1ae32bcb7dc427983e449fb9"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-03 · Eternally-Spiritbound: Separating a game item loader, its components, and inventory references"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
