@@ -5,12 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-15 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-04-16 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/UnityFolderPreset/commit/1bc7c39a9f5e0c2b4de05ca75730e4c2c3981584"><img src="assets/repo-gallery/unityfolderpreset.png" width="220" alt="2025-04-15 (Asia/Dhaka) · UnityFolderPreset: UnityFolderPreset: a reusable package creates configured Unity folders and template files."></a>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/398941a478c43b144cea833bd84fc61c33573819"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-15 (Asia/Dhaka) · Metro-Hustle: Metro-Hustle: shared area dimensions power debug bounds and building spawning."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/46cde3ab651a47f518e84a23dba638a7b1a7cd2a"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-16 (Asia/Dhaka) · Metro-Hustle: Metro-Hustle: a dedicated module defines visible spawn points while old sample assets are removed."></a>
+<a href="https://github.com/IAFahim/NZCore/commit/531f6bd29283694376ead0d7474b0f6ac8c9893f"><img src="assets/repo-gallery/nzcore.png" width="220" alt="2025-04-16 (Asia/Dhaka) · NZCore: NZCore: a documentation pull request added C# syntax highlighting and cleaned up README headings."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
