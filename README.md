@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/60bfc8d7c30a3d8df4f1c0a5290448324979efa3/Assets/_Root/Scripts/Presentations/Runtime/CharacterUI/Name_LevelUI.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="The character nameplate pulses with reactive level changes"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/b78ef99e0e7213da7bad603aeab1b78efe392ec0/Assets/_Root/Scripts/Controllers/Runtime/Effects/TakeDamageInterval.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A timed damage area can follow its owner and affect other targets"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
