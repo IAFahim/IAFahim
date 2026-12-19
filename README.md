@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-29 Asia/Dhaka -->
+<!-- date: 2024-11-30 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/1f34b0b118ea24f55bb26a36eb7ebf684b318e29"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-29 · Eternally-Spiritbound: Adding separate health and level gauges and boat prompts"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/a567a6121a882d6a4fb3fe1108f457d72d5091fa"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-30 · Eternally-Spiritbound: Seeds connect to the farming prototype’s crop data and planting logic"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
