@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-05-09 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/137d560eb5d6f38b6d1341f2938b1b50cfa7526e"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-09 · Metro-Hustle: Read player health into the display and tested current, maximum and bar bindings."></a>
-<a href="https://github.com/IAFahim/Unity-ECS-Vector/commit/33e52840dc5d35c33377cdda86f1b9dac102d99e"><img src="assets/repo-gallery/unity-ecs-vector.png" width="220" alt="2025-05-09 · Unity-ECS-Vector: Added ECS scenes illustrating vector addition and scalar multiplication."></a>
+<!-- date: 2025-05-10 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/bc7e3240bee9e7a6e515901c2fb8f00676553a1b"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-10 · Metro-Hustle: Added the ECS player prefab and linked it to an addressable Animator."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
