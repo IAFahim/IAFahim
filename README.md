@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-27 Asia/Dhaka -->
+<!-- date: 2024-08-28 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/4361336cb7f4dfa948f7cd929a6c67508d65b08e"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-27 · Soul: single drop handling, reusable animation curves, and optional crop particles"></a>
+<a href="https://github.com/IAFahim/Soul/commit/05e431c6e1bdaac17d1fdd784cb33f13a0489393"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-28 · Soul: crop-field initialization, planting grid resets, and particle loading"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
