@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-29 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/a21f6adbb0869a9bae16286b11618a11691cf290"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-29 · Metro-Hustle: Reworked runner motion states and transitions, and wired a character prefab into the animation test scene."></a>
+<!-- date: 2025-04-30 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/d261b15c85f491a72fffe0bfde19471f73939c2a"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-30 · Metro-Hustle: Added one-shot player, character and camera setup for the movement test scene."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
