@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-18 Asia/Dhaka -->
+<!-- date: 2024-09-19 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/94b5284b2d7095cb1624d59ddecb0834b7e5a49a"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-18 · Eternally-Spiritbound: Early URP 3D project setup and inventory storage scaffolding"></a>
-<a href="https://github.com/IAFahim/type_copy/commit/317443bc4db63a47cb8c7642af728297edf0e67b"><img src="assets/repo-gallery/iafahim-type-copy.png" width="220" alt="2024-09-18 · type_copy: Recursive clipboard collection with UTF-8 BOM and Latin-1 support"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/0822c27a3b38e961604dfc40836e002c9adfb091"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-19 · Eternally-Spiritbound: XP and local storage scaffolding with modifier and action editor work"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
