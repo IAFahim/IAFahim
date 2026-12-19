@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-03 Asia/Dhaka -->
+<!-- date: 2024-09-04 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/a8df7c27ca6e914b54a0a9bca5cace392421df8c"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-03 · Soul: building upgrade requirements and selection view"></a>
+<a href="https://github.com/IAFahim/Soul/commit/e10c4e877f72e5fd99c46ea9e35fd20be6e9d12e"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-04 · Soul: crop gathering fixes and upgrade requirement display"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
