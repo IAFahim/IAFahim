@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-08 Asia/Dhaka -->
+<!-- date: 2024-10-09 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/9fcf272b5cf8e623743a11355dc3d285bb7cdb15"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-08 · Eternally-Spiritbound: Tap and hold interactables, pickups, and overlap detection"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/3f36f5b5790f3ec79321ec96429afaa0aeee34cc"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-09 · Eternally-Spiritbound: Prototype shop interaction and rendering pipeline changes"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
