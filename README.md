@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-03 Asia/Dhaka -->
+<!-- date: 2024-11-04 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/8707ddd4771e0ed95960f0c10fd8b9e18673e4fd"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-03 · Eternally-Spiritbound: Connected the boat and shop focus, including a dedicated shop camera."></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/c9eeeb11df74da302595a16f1d23f0035b8a01c9"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-04 · Eternally-Spiritbound: Split boat controls and water settings into reusable model assets."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
