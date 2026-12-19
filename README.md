@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-08 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/ebcf738d32c3d9e76ff621cebfb2dbe7db1fa102"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-08 · Hold: Stored per-entity easing stages and drew waypoint, rotation and scale guides."></a>
+<!-- date: 2025-07-09 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/b7f7d2f7bd375c3518aa36320289842346fe10c3"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-09 · Hold: Routed idle, run, sprint and crouch to the animator with playback speeds."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
