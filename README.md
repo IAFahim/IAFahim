@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-12-01 Asia/Dhaka -->
+<!-- date: 2024-12-02 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/aad6a1fe5ee5402131afb4341198b4e1ac771e41"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-12-01 · Eternally-Spiritbound: Boat stats preview and the tabbed shop prototype"></a>
-<a href="https://github.com/IAFahim/Arty/commit/ffb239484137b6ba5785e03e65b37cb25cd83afa"><img src="assets/repo-gallery/iafahim-arty.png" width="220" alt="2024-12-01 · Arty: A new illustrated poster export"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/2b650d429484e515c1672aac6d5d9ff3c4352590"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-12-02 · Eternally-Spiritbound: Quick item pickups wired into the village prototype"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
