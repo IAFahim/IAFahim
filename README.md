@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/0efd59a35c8f8fccefd48af76df48763ff361b3b/Assets/_Root/Scripts/Datas/Runtime/Activities/OutSideRangeFollow.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A follower approaches from outside the radius and stops inside"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/f9e04d5a32ead3e268a1be1cae5f80173f31d2cb/Assets/_Root/Scripts/Datas/Runtime/Effects/FrictionEffect.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A timed friction effect tints the character yellow and then restores their original color"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
