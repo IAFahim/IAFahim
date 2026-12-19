@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-05-04 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/bcea12a2b6dac01df5b19a30996e4f51a7a9e2e1"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-04 · Metro-Hustle: Tested health subtraction and forward and jump speed stats in the UI test scene."></a>
+<!-- date: 2025-05-05 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/0485550b0b92cc6475029de950ae5224fe1869e7"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-05 · Metro-Hustle: Added heal-zone triggers and player health fields, then tested increasing the health value."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
