@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-12 Asia/Dhaka -->
+<!-- date: 2024-10-13 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/5dedb049bf372ddebcfa8ba4414b1296ebde08f2"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-12 · Eternally-Spiritbound: Prototype item drops and status-effect components"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/26b57f918b794576db717729b64069d60216cdd3"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-13 · Eternally-Spiritbound: Prototype boat health, entity stats and steering"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
