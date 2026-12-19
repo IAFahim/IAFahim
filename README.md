@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-06 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/bb0db0c8a7776b0f1d32124c0d285904675744ff"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-06 · Hold: Added independent X, Y and Z movement easing and a combined vector path."></a>
+<!-- date: 2025-07-07 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/e477077fdac44b85a7f8c07c16ebe118061bb1ff"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-07 · Hold: Added an asynchronous pool that binds reusable animated GameObjects to ECS poses."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
