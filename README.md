@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-03-01 Asia/Dhaka -->
+<!-- date: 2024-03-08 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE"><img src="assets/repo-gallery/eternally-spiritbound-re.png" width="220" alt="A newly initialized Unity project switches its editor defaults to 2D and adds sprite tooling."></a>
+  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="The v1.1.3 Android release ships, and its project documentation describes spatial audio cues for everyday objects."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
