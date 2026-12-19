@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-04 Asia/Dhaka -->
+<!-- date: 2024-09-05 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/e10c4e877f72e5fd99c46ea9e35fd20be6e9d12e"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-04 · Soul: crop gathering fixes and upgrade requirement display"></a>
+<a href="https://github.com/IAFahim/Soul/commit/9fcf4e41f01e23438eaedf4acd14f6ef7370c8f4"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-05 · Soul: farm selection camera and upgrade requirement highlighting"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
