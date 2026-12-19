@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-03-01 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-03-03 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/BankApp/commit/7b83443f25a32b6463ab9b804e6adaf5de56655e"><img src="assets/repo-gallery/bankapp.png" width="220" alt="2025-03-01 (Asia/Dhaka) · BankApp: Toy terminal app parsing deposits and withdrawals and updating a simulated balance with charges"></a>
-<a href="https://github.com/IAFahim/code_force_python/commit/0f0304cfd3f58ca0f9f2820062c219a6e953bb77"><img src="assets/repo-gallery/code-force-python.png" width="220" alt="2025-03-01 (Asia/Dhaka) · code_force_python: Programming exercises counting two-of-three votes and adding or subtracting a tally"></a>
+<a href="https://github.com/IAFahim/code_force_python/commit/cd10f2dc53aed3199f8a1ea62403cd744fdfeb71"><img src="assets/repo-gallery/code-force-python.png" width="220" alt="2025-03-03 (Asia/Dhaka) · code_force_python: Programming practice extracting a reusable tally function and counting whole dominoes on a rectangular board"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
