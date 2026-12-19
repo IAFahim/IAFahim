@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/0a5e245f7374e2e13e85a8e342d8cea30e3c4bf2"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-24 · Eternally-Spiritbound-RE · Load system rewrite, Render Graph, and saveable lookup tables"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/d0d80c81c25946479a9cb45c9a22bcaffd8bd43a"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-26 · Eternally-Spiritbound-RE · Movement system returns and asynchronous attack work"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
