@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-12-20 Asia/Dhaka -->
+<!-- date: 2024-12-21 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/GameWorld/commit/1b375a74a1407e2d933a4ff9918e4a14d32c0465"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-20 · GameWorld: Configurable water height and the first spring-damped rowboat buoyancy test"></a>
+<a href="https://github.com/IAFahim/GameWorld/commit/86c9baba4922472587f886e2d9979756ef9c9c51"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-21 · GameWorld: GameWorld: rowboat selection prototype and separate float and rotation damping"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
