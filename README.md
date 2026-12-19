@@ -5,13 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-18 (Asia/Dhaka) -->
-## Repositories today
-
-<p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/a9308046877c8dc49a8b480e968abc87c1231067"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-18 · Metro-Hustle: Modular building pieces, metro coaches and platform props were added, alongside camera and scene setup."></a>
-<a href="https://github.com/IAFahim/Foundation/commit/fa9038b755d92f2c31ee8352107365bd23a30ceb"><img src="assets/repo-gallery/iafahim-foundation.png" width="220" alt="2025-04-18 · Foundation: The editor and runtime update replaced DebugDraw with ImGizmos and added sorting-layer controls."></a>
-</p>
+<!-- date: 2025-04-19 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/1645a9047faea5f5e6b43415d3e503b0c19c93a3"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-19 · Metro-Hustle: The Unity test scene gained box and capsule objects, alongside player-data registration and camera wiring."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
