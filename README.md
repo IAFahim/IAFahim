@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-02 Asia/Dhaka -->
+<!-- date: 2024-09-03 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/6b948a8a2bc41c399f4dcaefe111b6aa8b42f3a9"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-02 · Soul: on-demand crop stages and farm upgrade changes"></a>
+<a href="https://github.com/IAFahim/Soul/commit/a8df7c27ca6e914b54a0a9bca5cace392421df8c"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-03 · Soul: building upgrade requirements and selection view"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
