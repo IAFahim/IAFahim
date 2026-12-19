@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/930499ae6130e52480cf9e8018821dda534b4dcd"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Stats save and reload; the character spawner now signals through an event bus"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/c2f3261c197ac4cf5b601c339c2e686539cab7dd"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Health and mana connect to modular character components and a health bar"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
