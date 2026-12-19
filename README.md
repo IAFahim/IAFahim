@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-03-30 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-03-31 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/f1299716c043d24f5bf953441147da2367131807"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-03-30 (Asia/Dhaka) · Metro-Hustle: Added parallel Burst ECS movement along Z and editor scaffolding."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/59075b2dc4961e5acd68cbd9f60a55e27c4f0829"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-03-31 (Asia/Dhaka) · Metro-Hustle: Added draft Unity ECS editor folders and assembly template parsing."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
