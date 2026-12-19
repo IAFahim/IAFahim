@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-10 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/7da3b64c4aaeeee976a63ebf9b0e23a9b59a6592"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-10 · Hold: Added input-driven ground movement, facing and early lateral swipe routing."></a>
+<!-- date: 2025-07-11 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/1b4502530f5bff01fa9dc1504f04e3d6d581c3bd"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-11 · Hold: Swipe controls for direction, jump and slide during the lane movement prototype"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
