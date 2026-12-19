@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-03-21 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-03-22 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/web_me/commit/93fc9f069a34b5652044b282c508cdb9718beaea"><img src="assets/repo-gallery/web-me.png" width="220" alt="2025-03-21 (Asia/Dhaka) · web_me: Press-and-hold text cycling with a pulse cue."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/918bc0ff016ca866d1894c499d83b47abe42160d"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-03-22 (Asia/Dhaka) · Metro-Hustle: Initial Unity URP project with desktop and mobile profiles."></a>
+<a href="https://github.com/IAFahim/web_me/commit/3d1ebbeeba87f49fbafc3989b36ba440def6da79"><img src="assets/repo-gallery/web-me.png" width="220" alt="2025-03-22 (Asia/Dhaka) · web_me: Simplified the text carousel to show only its position."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
