@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-20 Asia/Dhaka -->
+<!-- date: 2024-10-21 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/59bbf8ecd81a438cc57c8b28a49e983359c7bb05"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-20 · Eternally-Spiritbound: Boat control handoff and target-following steering"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/640bf9d78e80a993c3567dfee31e753a7277ebca"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-21 · Eternally-Spiritbound: Boarding the boat and transferring player control"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
