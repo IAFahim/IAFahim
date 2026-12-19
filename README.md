@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-11 Asia/Dhaka -->
+<!-- date: 2024-09-13 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/e5c391ffd4f462c0f2f2daa7147f59179da6aeb2"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-11 · Soul: Selected-building unlock and upgrade states"></a>
+<a href="https://github.com/IAFahim/Soul/commit/1e1f8dcc3f8e5dbd9cc8f6c9a923935ef35e42ca"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-13 · Soul: Building camera focus and blocked upgrades while producing"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
