@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-05-10 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/bc7e3240bee9e7a6e515901c2fb8f00676553a1b"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-10 · Metro-Hustle: Added the ECS player prefab and linked it to an addressable Animator."></a>
+<!-- date: 2025-06-29 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/parrot_unity_project/commit/285a5dafe510a76c5677a12f6d0db470904edd29"><img src="assets/repo-gallery/parrot-unity-project.png" width="220" alt="2025-06-29 · parrot_unity_project: Updated the imported sample’s rendering, input, navigation and asset-loading packages and graphics settings."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
