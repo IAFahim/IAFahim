@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-23 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/00afc381b6181c62719cf4251d223418559672c3"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-23 · Metro-Hustle: Added a ground-floor building spawner that places prefab variants at their configured scales."></a>
+<!-- date: 2025-04-24 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/f21c360b65d6d8e6d9342596a5072360fe258949"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-24 · Metro-Hustle: Added ground-aligned original and scaled building previews, and updated how spawned prefabs receive their scale."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
