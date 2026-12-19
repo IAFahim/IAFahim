@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-12-29 Asia/Dhaka -->
+<!-- date: 2024-12-30 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/GameWorld/commit/c0340d1370e04d640df8c51c2ca648ad9d448abe"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-29 · GameWorld: GameWorld: modular input routes the selected boat to an initial movement direction"></a>
+<a href="https://github.com/IAFahim/GameWorld/commit/87a19d12757994c26ce662cd5e99b33c0022b7c7"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-30 · GameWorld: GameWorld: boat steering and rotation moved to fixed-step simulation"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
