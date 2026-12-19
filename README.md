@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-07 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-04-08 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/81b95c535caffb293f60cfe3b5cdaf1a01339e16"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-07 (Asia/Dhaka) · Metro-Hustle: Set up a Track Spline scene and a separate prototype menu."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/d2ea7d01aa12626c4d0171c5ca8951b96cea84b2"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-08 (Asia/Dhaka) · Metro-Hustle: Wired a prototype UI Toolkit main menu to the Unity scene."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
