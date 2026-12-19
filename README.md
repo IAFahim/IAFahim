@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-27 Asia/Dhaka -->
+<!-- date: 2024-09-28 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/86da1bd067387a77f1011a49046b26594b18bae6"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-27 · Eternally-Spiritbound: Inventory capacity checks for collecting dropped items"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/7be2777cb723b916641598fade9a31b38e3e3ec1"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-28 · Eternally-Spiritbound: On-screen and off-screen target indicators and projectile prototype"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
