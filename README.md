@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-13 Asia/Dhaka -->
+<!-- date: 2024-10-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/26b57f918b794576db717729b64069d60216cdd3"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-13 · Eternally-Spiritbound: Prototype boat health, entity stats and steering"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/ac660f243981e0eae6ba009fadc8cccaf9e21b60"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-14 · Eternally-Spiritbound: Navigation and health UI loads for the spawned boat"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
