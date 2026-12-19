@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-12-30 Asia/Dhaka -->
+<!-- date: 2025-01-01 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/GameWorld/commit/87a19d12757994c26ce662cd5e99b33c0022b7c7"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-30 · GameWorld: GameWorld: boat steering and rotation moved to fixed-step simulation"></a>
+<a href="https://github.com/IAFahim/GameWorld/commit/37dc4bb3b66a43df68cc4d516c46ae6e3bbc8aa8"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2025-01-01 · GameWorld: GameWorld: prototype direction control turns tagged objects to face the selected main entity"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
