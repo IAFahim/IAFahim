@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-29 Asia/Dhaka -->
+<!-- date: 2024-09-30 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/6eb9990b8be988c0c6508b26f3debe12a69fafdb"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-29 · Eternally-Spiritbound: Separating the prototype’s attack logic, projectile behavior, and strategy"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/68104aac1f77dcc440636a6087988e3df81978d9"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-30 · Eternally-Spiritbound: Composing entity stat modifiers from a base, a rate and an additive value"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
