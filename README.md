@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-12 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/3e3c79254cac01a6986f3fd7316a7a73d68b591e"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-12 · Hold: Animation states for crouching, climbing, hanging and swimming"></a>
+<!-- date: 2025-07-13 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/78e9b48d21bfe8019967dfc109006cb6c40ff911"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-13 · Hold: Prototype lane movement and separate motion speed settings"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
