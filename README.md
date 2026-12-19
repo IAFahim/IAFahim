@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-11 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-04-12 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/67274eee59798b29dc4d1a6bb9f22da8aa3aa748"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-11 (Asia/Dhaka) · Metro-Hustle: Metro-Hustle: indexed splines, parallel path evaluation and speed scaled by path length."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/ac9a14a6a5e23e387901718c69a5408baeb94da7"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-12 (Asia/Dhaka) · Metro-Hustle: Metro-Hustle: obstacle pillars spawned from prefab definitions at authored positions beside a test spline."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
