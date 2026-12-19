@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-31 Asia/Dhaka -->
+<!-- date: 2024-11-01 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/0768fdb106d861d3607c30a368943559dd9d3ac5"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-31 · Eternally-Spiritbound: Boat targeting and obstacle-aware steering wired into the enemy prefab."></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/431e54f86677e9d84c1808890896bfa3565d1b9f"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-01 · Eternally-Spiritbound: Focus-target lookup starts and the bounds trigger records entry."></a>
+<a href="https://github.com/IAFahim/Test-Modeling/commit/b1605d6f58190f1109d0981a53bdc056903a81d7"><img src="assets/repo-gallery/iafahim-test-modeling.png" width="220" alt="2024-11-01 · Test-Modeling: Arranged road modules and driveway pieces in the Village scene."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
