@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-02 Asia/Dhaka -->
+<!-- date: 2024-11-03 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/99c3b6314942f270dce73b959be698c6ad8c4e52"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-02 · Eternally-Spiritbound: The bounds-activated boat encounter begins spawning from templates."></a>
-<a href="https://github.com/IAFahim/Test-Modeling/commit/d74793a2431db45e4839a62dbbd2a89f3b5aaa30"><img src="assets/repo-gallery/iafahim-test-modeling.png" width="220" alt="2024-11-02 · Test-Modeling: Placed crop fields and boat-store prefabs in the Village scene."></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/8707ddd4771e0ed95960f0c10fd8b9e18673e4fd"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-03 · Eternally-Spiritbound: Connected the boat and shop focus, including a dedicated shop camera."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
