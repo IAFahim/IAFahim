@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-12-21 Asia/Dhaka -->
+<!-- date: 2024-12-22 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/GameWorld/commit/86c9baba4922472587f886e2d9979756ef9c9c51"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-21 · GameWorld: GameWorld: rowboat selection prototype and separate float and rotation damping"></a>
+<a href="https://github.com/IAFahim/GameWorld/commit/5fe85898ba8efbb5cd389fc3a3d4e8da0c3c1354"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-22 · GameWorld: GameWorld: working selection, rotation direction and main camera prototype"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
