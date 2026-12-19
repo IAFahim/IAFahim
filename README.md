@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/b7b5ecb17a7e3c5c3affabb591ad9ca40caa82c2/Assets/_Root/Scripts/Controllers/Runtime/Cards/CardControl.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="An animated card lifts and follows the pointer within the camera bounds"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/60bfc8d7c30a3d8df4f1c0a5290448324979efa3/Assets/_Root/Scripts/Presentations/Runtime/CharacterUI/Name_LevelUI.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="The character nameplate pulses with reactive level changes"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
