@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-05-08 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/19e492877f9113c01c886766d27498b5dc0b5cc7"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-08 · Metro-Hustle: Connected the health text to the Game screen and tested it with placeholder values."></a>
+<!-- date: 2025-05-09 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/137d560eb5d6f38b6d1341f2938b1b50cfa7526e"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-09 · Metro-Hustle: Read player health into the display and tested current, maximum and bar bindings."></a>
+<a href="https://github.com/IAFahim/Unity-ECS-Vector/commit/33e52840dc5d35c33377cdda86f1b9dac102d99e"><img src="assets/repo-gallery/unity-ecs-vector.png" width="220" alt="2025-05-09 · Unity-ECS-Vector: Added ECS scenes illustrating vector addition and scalar multiplication."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
