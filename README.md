@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/1db449644d3d7496a179eb5f32019f4b54709a19/Assets/_Root/Scripts/Datas/Runtime/Effects/EffectRunner.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="An effect timer returns for another cycle before its final expiry"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/aeb3d5aef524b2dd3ae4409f7878a3167267a8d4/Assets/_Root/Scripts/Datas/Runtime/LookUpTables/SaveAbleLookUpTable.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Stats key-value pairs stored and restored by a lookup table"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
