@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-22 Asia/Dhaka -->
+<!-- date: 2024-08-23 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/862d1f84b30b444b3fbc02159bfa39a5026046b4"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-22 · Soul: shared crop production progression, worker counts, and timing"></a>
+<a href="https://github.com/IAFahim/Soul/commit/067586b4275ea8669adc0b9a53d65017f77eed9c"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-23 · Soul: pooled crop reward indicators and weight-aware inventory"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
