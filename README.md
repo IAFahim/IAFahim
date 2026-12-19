@@ -5,12 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-06 Asia/Dhaka -->
+<!-- date: 2024-09-07 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Trello-Report/commit/7b09f781a38da34f5f9721dd5a19d2e259952c5f"><img src="assets/repo-gallery/trello-report.png" width="220" alt="2024-09-06 · Trello-Report: report settings, bug and feedback routes, and screenshot visibility"></a>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/89d350f23f253603740d45f79c5ab8d179c96153"><img src="assets/repo-gallery/eternally-spiritbound.png" width="220" alt="2024-09-06 · Eternally-Spiritbound: initial Unity project and gameplay, general, and menu asset groups"></a>
+<a href="https://github.com/IAFahim/Soul/commit/2597ec4b51cced6503c4eba16c0f5e55508808b4"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-07 · Soul: 2D movement and effect-consumer rework"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/38b2ae863d50963d87489fbf90bfb68136860964"><img src="assets/repo-gallery/eternally-spiritbound.png" width="220" alt="2024-09-07 · Eternally-Spiritbound: 2D input, scene template, and freeze-effect setup"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
