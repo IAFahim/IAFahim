@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/920399cb2e620a7a65ddf069f192bb76d5399ec5"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Bounded health values update the HUD fill and width"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/79833d0563793fff060980c4bc4144b1d9acd79b"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Addressable player prefab loads at a marked spawn point"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
