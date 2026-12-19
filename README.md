@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-03-28 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-03-29 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/8a77002a7bec2d2da64f9176f92fba48946f27df"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-03-28 (Asia/Dhaka) · Metro-Hustle: Initial Unity character movement test along X."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/1826c4a0fced0ab8e570a83fea3386a6d3ddd033"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-03-29 (Asia/Dhaka) · Metro-Hustle: Added a Unity ECS character tag baker and editor scaffolding."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
