@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/9100869c5cc346e17c552cf3d7119061d8ab0601"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Heart framework refresh swaps VFX object tracking and removes a legacy mesh tool"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/920399cb2e620a7a65ddf069f192bb76d5399ec5"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Bounded health values update the HUD fill and width"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
