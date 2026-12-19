@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-16 Asia/Dhaka -->
+<!-- date: 2024-08-17 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/a042e07f56a8e6097c22ff08b85a4d6fc3e397c1"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-16 · Soul: player worker inventory and staffing requirements by type"></a>
+<a href="https://github.com/IAFahim/Soul/commit/1c609cc9bacd32a60c99c59b30f9cc5f4d39c156"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-17 · Soul: saved crop production records and separate inventory previews"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
