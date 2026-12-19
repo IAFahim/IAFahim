@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-11 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/1b4502530f5bff01fa9dc1504f04e3d6d581c3bd"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-11 · Hold: Swipe controls for direction, jump and slide during the lane movement prototype"></a>
+<!-- date: 2025-07-12 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/3e3c79254cac01a6986f3fd7316a7a73d68b591e"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-12 · Hold: Animation states for crouching, climbing, hanging and swimming"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
