@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-24 Asia/Dhaka -->
+<!-- date: 2024-08-25 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/612108adfd6071cc00b4bbaeb6d3f40e2dd2f59a"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-24 · Soul: crop-stage meshes, timed production, and allowed seed drops"></a>
+<a href="https://github.com/IAFahim/Soul/commit/eac67eae794662395b7359e7c78a9d5b89e8f903"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-25 · Soul: shared crop and egg farming building, with upgrade visuals and interactions"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
