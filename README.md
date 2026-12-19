@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/annulusgames/UnityProgressBar/pull/1"><img src="assets/repo-gallery/annulusgames-unityprogressbar.png" width="220" alt="Clicking the fill selects the entire progress bar in the scene editor"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/04b1ab0af86f43bba32cfe75daa68838ed741e87"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Clamped healing and temporary protection for reactive health"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
