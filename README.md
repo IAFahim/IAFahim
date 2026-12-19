@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-02 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/com.bovinelabs/pull/1"><img src="assets/repo-gallery/com.bovinelabs.png" width="220" alt="2025-07-02 · com.bovinelabs: Made the sample Window Mode option Windows-only; kept Resolution on both platforms."></a>
-<a href="https://github.com/IAFahim/Hold/commit/50ecd1650e8b01b2c53a7432b093128e68faad96"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-02 · hold: Assembled the starter Unity project with Anchor, ECS, physics and URP dependencies."></a>
+<!-- date: 2025-07-03 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/3a65e63b4e010478de86a3149b4a83e9b4247869"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-03 · Hold: Added configurable movement easing with curve, wrap and reverse settings."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
