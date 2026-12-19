@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/79833d0563793fff060980c4bc4144b1d9acd79b"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Addressable player prefab loads at a marked spawn point"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/c0bdd8be9fc1c937be740e85e6a40bf21b630a89"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Character facing mirrors left and right with movement"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
