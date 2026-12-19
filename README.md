@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-14 Asia/Dhaka -->
+<!-- date: 2024-11-15 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/367dde81c006a56088856acf33debe5c91e0e93e"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-14 · Eternally-Spiritbound: Currency purchase wiring, boat selection scroll view and stats tabs"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/9047c4cce5d697991c357bd4ecafb353feefa64e"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-15 · Eternally-Spiritbound: Connected shop controller and tab controls"></a>
+<a href="https://github.com/IAFahim/Test-Modeling/commit/d2b902e4f2394a413d38f829ed2c6224bea42e0a"><img src="assets/repo-gallery/iafahim-test-modeling.png" width="220" alt="2024-11-15 · Test-Modeling: Consolidated the existing village scene and asset folders and updated build and package settings"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
