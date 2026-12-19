@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/aeb3d5aef524b2dd3ae4409f7878a3167267a8d4/Assets/_Root/Scripts/Datas/Runtime/LookUpTables/SaveAbleLookUpTable.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Stats key-value pairs stored and restored by a lookup table"></a>
+  <a href="https://github.com/thangchung/clean-code-dotnet/pull/127"><img src="assets/repo-gallery/thangchung-clean-code-dotnet.png" width="220" alt="A documentation example corrected to return a single string"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
