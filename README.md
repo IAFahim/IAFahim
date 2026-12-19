@@ -9,8 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/c9d97e57073c7351189c69869c08fabae7b2b343"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-27 · Eternally-Spiritbound-RE · Input provider and controller movement"></a>
-  <a href="https://github.com/annulusgames/LucidRandom/pull/3"><img src="assets/repo-gallery/annulusgames-lucidrandom.png" width="220" alt="2024-05-27 · LucidRandom · Opened a proposal for tolerance-aware float comparisons"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/e396f68001f04186265ffb077f47bb8232c4deca"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-28 · Eternally-Spiritbound-RE · Character switching, camera follow, and input refactoring"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
