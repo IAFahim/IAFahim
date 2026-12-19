@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/05b80776ab534aae266f8cbf2d597c2148d49b23/Assets/_Root/Scripts/Controllers/Runtime/DamageAuthoring.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A timed 2D damage trigger and its cooldown"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/461da7b06b9893337496608abf24f17ffb6cf305/Assets/_Root/Scripts/Controllers/Runtime/TarpDamage.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Warning, moving active hitbox, and cooldown for an animated game hazard"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
