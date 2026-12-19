@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-18 Asia/Dhaka -->
+<!-- date: 2024-11-19 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/ba02100cb7479c038d3ac2970ab6b4d02aca5adf"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-18 · Eternally-Spiritbound: Crop interaction prototype with a marker following the drag"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/bb908b739c0db1acd113826ec51eec78644b599b"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-19 · Eternally-Spiritbound: Crop grid with one plant lifted from the nearest cell"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
