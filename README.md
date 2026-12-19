@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-07 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/e477077fdac44b85a7f8c07c16ebe118061bb1ff"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-07 · Hold: Added an asynchronous pool that binds reusable animated GameObjects to ECS poses."></a>
+<!-- date: 2025-07-08 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/ebcf738d32c3d9e76ff621cebfb2dbe7db1fa102"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-08 · Hold: Stored per-entity easing stages and drew waypoint, rotation and scale guides."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
