@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/4f69d27d4785f3aff223514426ba53e7ea0854d0/Assets/_Root/Scripts/Controllers/Runtime/EllipticalPathRotation.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A sprite follows an adjustable oval path and can rotate around itself"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/f37b1d72725a158ac85b89a76adf0c521beaf7b1/Assets/_Root/Scripts/Controllers/Runtime/Movements/Orbit2D.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A stationary orbit parent drives a separate child through interchangeable motion hooks"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
