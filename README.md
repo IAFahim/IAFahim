@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-07 Asia/Dhaka -->
+<!-- date: 2024-11-08 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/c1b54ac63e92117389e5b9e263c582508a24df2c"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-07 · Eternally-Spiritbound: Dodge, armor, and shield damage handling"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/27861dc0d9a35abd466725a165fb4c00018bc9f9"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-08 · Eternally-Spiritbound: Boat selector, status icons, and shop UI prototypes"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
