@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-17 Asia/Dhaka -->
+<!-- date: 2024-08-18 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/1c609cc9bacd32a60c99c59b30f9cc5f4d39c156"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-17 · Soul: saved crop production records and separate inventory previews"></a>
+<a href="https://github.com/IAFahim/Soul/commit/2b7ffc0417b45accda0f9718e029d76b4bc75278"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-18 · Soul: timed harvest completion and the collectible reward popup"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
