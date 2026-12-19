@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-15 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/0b7048ba7a659daaf996d18fe58737564ab42048"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-15 · Hold: Configurable day and night sky with clouds and a rotating Sun Axis"></a>
+<!-- date: 2025-07-16 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/bcda61568730f36134f75785a6fb569dd52d141c"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-16 · Hold: First scene collider and body using the Unity Physics package"></a>
+<a href="https://github.com/IAFahim/cses/commit/61325c057112eb518f6a9972bf8c67255d63277e"><img src="assets/repo-gallery/cses.png" width="220" alt="2025-07-16 · cses: Python Missing Number exercise scans the gap after sorting"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
