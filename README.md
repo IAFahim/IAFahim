@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/f9e04d5a32ead3e268a1be1cae5f80173f31d2cb/Assets/_Root/Scripts/Datas/Runtime/Effects/FrictionEffect.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A timed friction effect tints the character yellow and then restores their original color"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/ca0566876461b4e1ed331ff79717f80097a9b7f6/Assets/_Root/Scripts/Datas/Runtime/Effects/FrictionEffect.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A detachable friction setting moves between a separate collection and its target"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
