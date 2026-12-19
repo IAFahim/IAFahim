@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-01-05 Asia/Dhaka -->
+<!-- date: 2025-01-13 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/GameWorld/commit/cbcdec215fd60608aa900d43603451c2e1b8d307"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2025-01-05 · GameWorld: A model boat and its straight wake depict fixed-step movement toward the target."></a>
+<a href="https://github.com/IAFahim/Periodic-Table/commit/ce794076cbfabba0ff2217505b58a9f1622077d9"><img src="assets/repo-gallery/periodic-table.png" width="220" alt="2025-01-13 · Periodic-Table: Pair of specimen cards for the first editable hydrogen and helium data records."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
