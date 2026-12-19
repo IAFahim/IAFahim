@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/87cbe533d99047025f229c32ea7adc0837ce5883/Assets/_Root/Prefabs/UI/Joy%20Stick%20Canvas.prefab"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="The joystick, spell and control interfaces become reusable prefabs"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/e98eb3bb86972b79abb7714787c2a9ea35e295fc/Assets/_Root/Scenes/Testing.unity"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-12 · Eternally-Spiritbound-RE · Bridge and cottage added to the test scene"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
