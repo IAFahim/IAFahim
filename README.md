@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-12 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-04-13 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/ac9a14a6a5e23e387901718c69a5408baeb94da7"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-12 (Asia/Dhaka) · Metro-Hustle: Metro-Hustle: obstacle pillars spawned from prefab definitions at authored positions beside a test spline."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/9d83dca5ef453f8097632b3da8fa7357da54eef9"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-13 (Asia/Dhaka) · Metro-Hustle: Metro-Hustle: the runner tracks distance along a spline and turns to follow its tangent."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
