@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-14 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/7497d3327daa8b36e2496fd477c3e1099508aa21"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-14 · Hold: Prototype lateral input switches the runner between lanes"></a>
-<a href="https://github.com/IAFahim/cses/commit/ec66aedbb72d11d307a53e83c5c4242dd4ac752b"><img src="assets/repo-gallery/cses.png" width="220" alt="2025-07-14 · cses: First Python exercise branches by odd and even inputs"></a>
+<!-- date: 2025-07-15 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/0b7048ba7a659daaf996d18fe58737564ab42048"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-15 · Hold: Configurable day and night sky with clouds and a rotating Sun Axis"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
