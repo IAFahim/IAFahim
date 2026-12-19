@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-09 Asia/Dhaka -->
+<!-- date: 2024-11-10 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/4807832bce67f0b5b7c3e4a6aa09feeb5915d6f1"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-09 · Eternally-Spiritbound: Boat-shop layout adapted for different screen sizes"></a>
-<a href="https://github.com/IAFahim/Test-Modeling/commit/e9a49b95168c009e954ffa61e18a8f58d51e6717"><img src="assets/repo-gallery/iafahim-test-modeling.png" width="220" alt="2024-11-09 · Test-Modeling: Bridge bazaar stalls and village-scene dressing"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/4f43f8bcf372476972309f2eddb531fb81a43a8d"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-10 · Eternally-Spiritbound: Boat shop placement separated from spawning"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
