@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-30 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/d261b15c85f491a72fffe0bfde19471f73939c2a"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-30 · Metro-Hustle: Added one-shot player, character and camera setup for the movement test scene."></a>
+<!-- date: 2025-05-04 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/bcea12a2b6dac01df5b19a30996e4f51a7a9e2e1"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-04 · Metro-Hustle: Tested health subtraction and forward and jump speed stats in the UI test scene."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
