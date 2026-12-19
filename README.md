@@ -5,11 +5,13 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-12-14 Asia/Dhaka -->
+<!-- date: 2024-12-15 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/3d-Island/commit/a52c5d4db888da45992e78d836dd44b54f301aac"><img src="assets/repo-gallery/iafahim-3d-island.png" width="220" alt="2024-12-14 · 3d-Island: New terrain and integrated low-poly island assets"></a>
+<a href="https://github.com/IAFahim/GameWorld/commit/5ae4049f8cc3de4bcc197fa0b38376a174d51414"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-15 · GameWorld: Grouped Addressables and project setup for a manually triggered desktop build"></a>
+<a href="https://github.com/IAFahim/CSharpProblemSolve/commit/dec1c7c774d68092cf04b97bfbed71377ee4261d"><img src="assets/repo-gallery/csharpproblemsolve.png" width="220" alt="2024-12-15 · CSharpProblemSolve: Reusable solution harness with sample file input/output and console fallback"></a>
+<a href="https://github.com/IAFahim/CodeForce.Div.4/commit/f1d924a460c7d21eb4f324c429d5861e2472fa6c"><img src="assets/repo-gallery/codeforce-div-4.png" width="220" alt="2024-12-15 · CodeForce.Div.4: Standalone buffered console solution for the Robin Helps coin-distribution problem"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
