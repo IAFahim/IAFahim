@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-18 Asia/Dhaka -->
+<!-- date: 2024-08-19 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/2b7ffc0417b45accda0f9718e029d76b4bc75278"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-18 · Soul: timed harvest completion and the collectible reward popup"></a>
+<a href="https://github.com/IAFahim/Soul/commit/f377a291b30913f059ab4273252a0a7bfaf3562b"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-19 · Soul: reused upgrade parts, bounded inventory weight, and reward notifications"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
