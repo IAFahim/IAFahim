@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-13 Asia/Dhaka -->
+<!-- date: 2024-09-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/1e1f8dcc3f8e5dbd9cc8f6c9a923935ef35e42ca"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-13 · Soul: Building camera focus and blocked upgrades while producing"></a>
+<a href="https://github.com/IAFahim/Soul/commit/9377845a90a6b0ffc6cc368d0d9a1ea9e5b10973"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-14 · Soul: Boat reward interaction and upgrade-panel dismissal"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
