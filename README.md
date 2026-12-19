@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-22 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/83cf027a1ea70f3a3e0ad466bad3d79f4144cb24"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-22 · Metro-Hustle: Added Unity Animation Rigging, updated the animation scene, and revised the Android build workflow."></a>
+<!-- date: 2025-04-23 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/00afc381b6181c62719cf4251d223418559672c3"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-23 · Metro-Hustle: Added a ground-floor building spawner that places prefab variants at their configured scales."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
