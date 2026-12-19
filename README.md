@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/ca0566876461b4e1ed331ff79717f80097a9b7f6/Assets/_Root/Scripts/Datas/Runtime/Effects/FrictionEffect.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A detachable friction setting moves between a separate collection and its target"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/62662bf72da0be5d7a0946a2fb966a84781f170f/Assets/_Root/Scripts/Datas/Runtime/Effects/EffectRunner.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A game effect progresses from delayed start to active stacks and expiry"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
