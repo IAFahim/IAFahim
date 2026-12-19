@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-14 Asia/Dhaka -->
+<!-- date: 2024-08-15 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/5d9d5560acd996920dac9f83aa533fe296d4e7b8"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-14 · Soul: crop-field levels, coin costs, and drag-and-drop previews"></a>
+<a href="https://github.com/IAFahim/Soul/commit/f8b8722129da426a61187f24c406cbace7680142"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-15 · Soul: worker roles, production requirements, and timed crop conversion"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
