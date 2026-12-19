@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/c2f3261c197ac4cf5b601c339c2e686539cab7dd"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Health and mana connect to modular character components and a health bar"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/4aa5067c006b77c4113b89b3659a7831a489f6ad"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Reactive character health feeds the health bar beside the character name"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
