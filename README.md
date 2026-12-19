@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-09 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-04-10 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/1d37ec624f49be254ffdc8c63fdf08945e62d868"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-09 (Asia/Dhaka) · Metro-Hustle: Separated Kolkata reference-map and spline scenes."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/719b59acb96ddef78fdb92d6b22ff8e4cc62f14b"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-10 (Asia/Dhaka) · Metro-Hustle: Metro-Hustle: the player follows a linked baked spline through its authored knots."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
