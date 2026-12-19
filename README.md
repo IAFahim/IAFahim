@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-19 Asia/Dhaka -->
+<!-- date: 2024-08-20 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/f377a291b30913f059ab4273252a0a7bfaf3562b"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-19 · Soul: reused upgrade parts, bounded inventory weight, and reward notifications"></a>
+<a href="https://github.com/IAFahim/Soul/commit/795e22f84b533c5559c77d3da273ca15348f76b8"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-20 · Soul: inventory change events, weight limits, and reward notices"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
