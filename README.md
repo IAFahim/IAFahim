@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-03-20 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-03-21 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/type_copy/commit/8e07584fe305cbfdc1ec83b24f6d50d236b24279"><img src="assets/repo-gallery/type-copy.png" width="220" alt="2025-03-20 (Asia/Dhaka) · type_copy: Local file utility now returns collected text and leaves clipboard writes to the command-line entry point"></a>
-<a href="https://github.com/IAFahim/web_me/commit/0c3c6b5ae530d5c6af10f0d7be9b62066f8808d0"><img src="assets/repo-gallery/web-me.png" width="220" alt="2025-03-20 (Asia/Dhaka) · web_me: Initial Next.js project scaffold, not a finished site"></a>
+<a href="https://github.com/IAFahim/web_me/commit/93fc9f069a34b5652044b282c508cdb9718beaea"><img src="assets/repo-gallery/web-me.png" width="220" alt="2025-03-21 (Asia/Dhaka) · web_me: Press-and-hold text cycling with a pulse cue."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
