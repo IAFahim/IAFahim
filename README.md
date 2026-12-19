@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-20 Asia/Dhaka -->
+<!-- date: 2024-11-21 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/0faadf1c3071208200e064d297f25c72a3e8cd32"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-20 · Eternally-Spiritbound: Breadcrumb trail storing positions for fall recovery"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/4d94fb042db7bde1556df1932bdc4d2be427aa08"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-21 · Eternally-Spiritbound: Adjusting toon colors and lighting in a village render"></a>
+<a href="https://github.com/IAFahim/Foundation/commit/4a9d44966177cf2a2071f37fc78d2f05a876ecc9"><img src="assets/repo-gallery/iafahim-foundation.png" width="220" alt="2024-11-21 · Foundation: Correcting the runtime touch-input wrapper type"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
