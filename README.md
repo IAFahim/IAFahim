@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-05 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-04-07 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/7b98117907c8774eb5f3f353831a2b061d4b3f8b"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-05 (Asia/Dhaka) · Metro-Hustle: Assembly-folder generation and a prototype ECS target position update."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/81b95c535caffb293f60cfe3b5cdaf1a01339e16"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-07 (Asia/Dhaka) · Metro-Hustle: Set up a Track Spline scene and a separate prototype menu."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
