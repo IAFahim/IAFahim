@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-29 Asia/Dhaka -->
+<!-- date: 2024-10-30 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/38afa7cd9db6948c41d6558e351abcb37d2ac8a9"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-29 · Eternally-Spiritbound: Target deactivation clears the target and stops automatic steering"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/05d66deda684a6d9d1ee52de025c0f7050a50f31"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-30 · Eternally-Spiritbound: Compass removal and Heart framework integration"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
