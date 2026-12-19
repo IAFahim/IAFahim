@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-03-08 Asia/Dhaka -->
+<!-- date: 2024-03-11 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Blinds-Eye"><img src="assets/repo-gallery/blinds-eye.png" width="220" alt="The v1.1.3 Android release ships, and its project documentation describes spatial audio cues for everyday objects."></a>
+  <a href="https://github.com/FarrokhGames/Inventory/pull/23"><img src="assets/repo-gallery/farrokhgames-inventory.png" width="220" alt="Inventory documentation proposal standardizing four C# example labels"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
