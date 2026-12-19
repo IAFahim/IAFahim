@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-13 Asia/Dhaka -->
+<!-- date: 2024-11-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/de5ee6a5fc23e07a0905db5dbef54b8a75981fd6"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-13 · Eternally-Spiritbound: Linked boat spawn points and wired towboat prices into shop focus"></a>
-<a href="https://github.com/IAFahim/Foundation/commit/19a266b8e83b83df00690c27115d111bbe55d990"><img src="assets/repo-gallery/iafahim-foundation.png" width="220" alt="2024-11-13 · Foundation: Mouse and enhanced touch routed into the same optional Unity input module"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/367dde81c006a56088856acf33debe5c91e0e93e"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-14 · Eternally-Spiritbound: Currency purchase wiring, boat selection scroll view and stats tabs"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
