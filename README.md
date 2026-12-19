@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-21 Asia/Dhaka -->
+<!-- date: 2024-10-22 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/640bf9d78e80a993c3567dfee31e753a7277ebca"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-21 · Eternally-Spiritbound: Boarding the boat and transferring player control"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/1a5a8215cf1d6c3205d9056a5b6acbec0bc431a5"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-22 · Eternally-Spiritbound: Interaction focus returns correctly to the previous object"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
