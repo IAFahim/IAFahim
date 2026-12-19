@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-25 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/af775471932f59cb5601903b3d8b116aeadea146"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-25 · Metro-Hustle: Illustrated Game Stats editor and debug test with a runner-scene camera."></a>
+<!-- date: 2025-04-28 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/b96065f1ac495ba30f335ffc3f141cd6d4850b34"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-28 · Metro-Hustle: Added the Runner Controller with breathing-idle, fast-run and jump clips."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
