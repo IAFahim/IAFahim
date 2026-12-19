@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-13 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/78e9b48d21bfe8019967dfc109006cb6c40ff911"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-13 · Hold: Prototype lane movement and separate motion speed settings"></a>
+<!-- date: 2025-07-14 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/7497d3327daa8b36e2496fd477c3e1099508aa21"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-14 · Hold: Prototype lateral input switches the runner between lanes"></a>
+<a href="https://github.com/IAFahim/cses/commit/ec66aedbb72d11d307a53e83c5c4242dd4ac752b"><img src="assets/repo-gallery/cses.png" width="220" alt="2025-07-14 · cses: First Python exercise branches by odd and even inputs"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
