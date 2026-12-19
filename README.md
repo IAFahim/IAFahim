@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-14 Asia/Dhaka -->
+<!-- date: 2024-10-15 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/ac660f243981e0eae6ba009fadc8cccaf9e21b60"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-14 · Eternally-Spiritbound: Navigation and health UI loads for the spawned boat"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/da8f232008eb510f384a97159cf9578f1375c3a2"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-15 · Eternally-Spiritbound: Scene skyboxes and a target flash with a brief pause on damage"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
