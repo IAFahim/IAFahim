@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/cd6c75cdd4c96a97acf10c157444de3306a065e6/Assets/_Root/Scripts/Controllers/Runtime/Ropes/Rope2D.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A 2D rope bending around a block between its anchor and player"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/0efd59a35c8f8fccefd48af76df48763ff361b3b/Assets/_Root/Scripts/Datas/Runtime/Activities/OutSideRangeFollow.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A follower approaches from outside the radius and stops inside"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
