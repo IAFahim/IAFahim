@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-16 Asia/Dhaka -->
+<!-- date: 2024-11-17 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/315311bd711d67c137da67996a88fc7de0f274b5"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-16 · Eternally-Spiritbound: Grid-based seed placement and crop growth logic"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/f2c4dfdf14e889d9d68ec3041a844e778f6ee911"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-17 · Eternally-Spiritbound: GPU-instanced crop rendering in the farming prototype"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
