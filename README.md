@@ -9,7 +9,8 @@
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/GameStore/commit/4d1cbed8535c585954f05b4c2bdf0dfaf6af5f68"><img src="assets/repo-gallery/iafahim-gamestore.png" width="220" alt="2024-06-15 · GameStore: seeded genre data and expanded editing endpoints"></a>
+<a href="https://github.com/IAFahim/GameStore/commit/ef3d3dec75a541735b558e81b6618a57bb4700cb"><img src="assets/repo-gallery/iafahim-gamestore.png" width="220" alt="2024-06-16 · GameStore: async genre query mapped into response objects"></a>
+<a href="https://github.com/IAFahim/Shaders/commit/0d5770eb6878077053d4f146119a2955205bfb86"><img src="assets/repo-gallery/iafahim-shaders.png" width="220" alt="2024-06-16 · Shaders: color fills, split screen and a centered circle"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
