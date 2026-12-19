@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-03-31 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-04-02 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/59075b2dc4961e5acd68cbd9f60a55e27c4f0829"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-03-31 (Asia/Dhaka) · Metro-Hustle: Added draft Unity ECS editor folders and assembly template parsing."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/506d18aa47161f26f2cf9ab570c2d3e11296c0dc"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-02 (Asia/Dhaka) · Metro-Hustle: Reorganized prototype scenes and separated ECS input and movement data."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
