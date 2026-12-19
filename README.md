@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/b78ef99e0e7213da7bad603aeab1b78efe392ec0/Assets/_Root/Scripts/Controllers/Runtime/Effects/TakeDamageInterval.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A timed damage area can follow its owner and affect other targets"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/4f69d27d4785f3aff223514426ba53e7ea0854d0/Assets/_Root/Scripts/Controllers/Runtime/EllipticalPathRotation.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A sprite follows an adjustable oval path and can rotate around itself"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
