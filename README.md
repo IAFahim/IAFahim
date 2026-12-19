@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-11 Asia/Dhaka -->
+<!-- date: 2024-10-12 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/19392bed967725a032242c880028f7737f519e76"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-11 · Eternally-Spiritbound: Spawn pooling and target boat steering"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/5dedb049bf372ddebcfa8ba4414b1296ebde08f2"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-12 · Eternally-Spiritbound: Prototype item drops and status-effect components"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
