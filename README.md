@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-01-01 Asia/Dhaka -->
+<!-- date: 2025-01-04 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/GameWorld/commit/37dc4bb3b66a43df68cc4d516c46ae6e3bbc8aa8"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2025-01-01 · GameWorld: GameWorld: prototype direction control turns tagged objects to face the selected main entity"></a>
+<a href="https://github.com/IAFahim/GameWorld/commit/a8812839e3af032dd598fd42a5695e1d2d68c791"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2025-01-04 · GameWorld: A rotating dial and its short arc depict the target-facing controller switching to radians."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
