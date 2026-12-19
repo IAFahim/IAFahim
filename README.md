@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-24 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/f21c360b65d6d8e6d9342596a5072360fe258949"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-24 · Metro-Hustle: Added ground-aligned original and scaled building previews, and updated how spawned prefabs receive their scale."></a>
+<!-- date: 2025-04-25 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/af775471932f59cb5601903b3d8b116aeadea146"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-25 · Metro-Hustle: Illustrated Game Stats editor and debug test with a runner-scene camera."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
