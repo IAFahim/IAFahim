@@ -1,7 +1,7 @@
 <!-- profile-progress-portrait:start -->
 ## From the workshop
 
-![A craftsperson fits a lintel to a Rajshahi courtyard house model below a coastal cottage and an Old Dhaka shophouse.](assets/progress-portrait.png)
+![On a model-maker’s bench, a tiny walker passes three clinic shelves beside a façade study with two recessed upper windows.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
