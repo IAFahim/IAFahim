@@ -5,11 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-02-22 Asia/Dhaka -->
+<!-- date: 2025-02-27 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/BetterCallFahim/commit/1b05662d79d7c080e12a6a12607639c79c3df470"><img src="assets/repo-gallery/bettercallfahim.png" width="220" alt="2025-02-22 · BetterCallFahim: A reservation token enters a stamp and joins the calendar’s date tiles"></a>
+<a href="https://github.com/IAFahim/bank_scammer/commit/5bc7a02f5f0645297e50ada985d31ec18eb3e89e"><img src="assets/repo-gallery/bank-scammer.png" width="220" alt="2025-02-27 (Asia/Dhaka) · bank_scammer: Toy deposit exercise adding a fixed bonus before a balance threshold stops the loop"></a>
+<a href="https://github.com/IAFahim/code_force_python/commit/ad74d1e63886a25ac5708fb2f9b1d64a436aa4ce"><img src="assets/repo-gallery/code-force-python.png" width="220" alt="2025-02-27 (Asia/Dhaka) · code_force_python: Programming exercise shortening long words to their first and last letters with an omitted-letter count"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
