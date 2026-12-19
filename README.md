@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-02-21 Asia/Dhaka -->
+<!-- date: 2024-03-01 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/ScaffoldLibrary/Schemas"><img src="assets/repo-gallery/schemas.png" width="220" alt="Nine existing README examples gain C# syntax highlighting."></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE"><img src="assets/repo-gallery/eternally-spiritbound-re.png" width="220" alt="A newly initialized Unity project switches its editor defaults to 2D and adds sprite tooling."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
