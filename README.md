@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-19 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/1645a9047faea5f5e6b43415d3e503b0c19c93a3"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-19 · Metro-Hustle: The Unity test scene gained box and capsule objects, alongside player-data registration and camera wiring."></a>
+<!-- date: 2025-04-20 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/776c6d0eeb07f802f8653b8d24f128a0c1a688c4"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-20 · Metro-Hustle: Spline-link authoring and collision-feedback setup, plus an Android build workflow."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
