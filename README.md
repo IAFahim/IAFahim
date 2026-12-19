@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-16 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/bcda61568730f36134f75785a6fb569dd52d141c"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-16 · Hold: First scene collider and body using the Unity Physics package"></a>
-<a href="https://github.com/IAFahim/cses/commit/61325c057112eb518f6a9972bf8c67255d63277e"><img src="assets/repo-gallery/cses.png" width="220" alt="2025-07-16 · cses: Python Missing Number exercise scans the gap after sorting"></a>
+<!-- date: 2025-07-17 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/991ea7f2eea4336a5d85fb1dab8efe03154a493e"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-17 · Hold: Kinematic character setup with grounded input and an orbit camera"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
