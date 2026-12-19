@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/1f2f8201271c23910d933880e1211252f16deda4/Assets/Heart/Modules/PrimeTween/Runtime/Internal/ReusableTween.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A looping animation arc illustrates elapsed-time tween cycle accounting"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/1db449644d3d7496a179eb5f32019f4b54709a19/Assets/_Root/Scripts/Datas/Runtime/Effects/EffectRunner.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="An effect timer returns for another cycle before its final expiry"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
