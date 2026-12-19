@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Trello-Report/commit/754ded54cad9ff5a73a9b937c11a415b8250c214"><img src="assets/repo-gallery/iafahim-trello-report.png" width="220" alt="2024-08-07 · Trello-Report: Unity bug and feedback form creates cards with optional screenshots"></a>
+<a href="https://github.com/IAFahim/Soul/commit/3d9f2fa05e8fef87f5677c38d3c9bb4e01c91aa0"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-12 · Soul: seed and crop assets and early weight-aware inventory work"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
