@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/dc6c717428eaab69fa4249ca8b24a1755bc3d2d2"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-30 · Eternally-Spiritbound-RE · Input provider and consumer split, camera and editor changes"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/52b4edcb449415fd52ee4cc3e4bd4e0a2844f91f"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-31 · Eternally-Spiritbound-RE · Unity update, input consumer fix, and follow work"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
