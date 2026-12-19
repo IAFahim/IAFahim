@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-12-13 Asia/Dhaka -->
+<!-- date: 2024-12-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/3d-Island/commit/825dcc07dc6fd50fea85aa4a6058bb7873649585"><img src="assets/repo-gallery/iafahim-3d-island.png" width="220" alt="2024-12-13 · 3d-Island: Initial Unity island scene with input and separate PC/mobile rendering profiles"></a>
+<a href="https://github.com/IAFahim/3d-Island/commit/a52c5d4db888da45992e78d836dd44b54f301aac"><img src="assets/repo-gallery/iafahim-3d-island.png" width="220" alt="2024-12-14 · 3d-Island: New terrain and integrated low-poly island assets"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
