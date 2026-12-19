@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-23 Asia/Dhaka -->
+<!-- date: 2024-11-24 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/d171fd74c308d20957be41379d7691b131c0f691"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-23 · Eternally-Spiritbound: Correcting the materials on existing game boat models"></a>
-<a href="https://github.com/IAFahim/Arty/commit/cea4887013982a8ca3f456c0d50815eeea1eeced"><img src="assets/repo-gallery/iafahim-arty.png" width="220" alt="2024-11-23 · Arty: First poster project with Illustrator sources and PNG exports"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/cbb096ae2d6b80b071780d147b26b22bd4171457"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-24 · Eternally-Spiritbound: Resetting the render settings on waterfront materials"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
