@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/f37b1d72725a158ac85b89a76adf0c521beaf7b1/Assets/_Root/Scripts/Controllers/Runtime/Movements/Orbit2D.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A stationary orbit parent drives a separate child through interchangeable motion hooks"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/87cbe533d99047025f229c32ea7adc0837ce5883/Assets/_Root/Prefabs/UI/Joy%20Stick%20Canvas.prefab"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="The joystick, spell and control interfaces become reusable prefabs"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
