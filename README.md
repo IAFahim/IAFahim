@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/4aa5067c006b77c4113b89b3659a7831a489f6ad"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Reactive character health feeds the health bar beside the character name"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/b7b5ecb17a7e3c5c3affabb591ad9ca40caa82c2/Assets/_Root/Scripts/Controllers/Runtime/Cards/CardControl.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="An animated card lifts and follows the pointer within the camera bounds"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
