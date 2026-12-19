@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-28 Asia/Dhaka -->
+<!-- date: 2024-11-29 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/a82ad7c09699cf33db58522aa73074740f1cfe43"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-28 · Eternally-Spiritbound: Camera-facing popups scale and return to a reusable pool"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/1f34b0b118ea24f55bb26a36eb7ebf684b318e29"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-29 · Eternally-Spiritbound: Adding separate health and level gauges and boat prompts"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
