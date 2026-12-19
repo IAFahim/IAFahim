@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-09 Asia/Dhaka -->
+<!-- date: 2024-10-10 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/3f36f5b5790f3ec79321ec96429afaa0aeee34cc"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-09 · Eternally-Spiritbound: Prototype shop interaction and rendering pipeline changes"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/10dce8d08005230ae441622dbfce4a2e9beb96de"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-10 · Eternally-Spiritbound: Boat spawn waves and random placement in a ring"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
