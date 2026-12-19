@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-27 Asia/Dhaka -->
+<!-- date: 2024-10-28 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/b71290acb8afda3c5e49bcebe3601a6907b18bc2"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-27 · Eternally-Spiritbound: Vehicle mount and dismount, with early boat stat scaffolding"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/38f9565b1dfea837282e9dbeedcee40062000462"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-28 · Eternally-Spiritbound: Direct game target selection and focus-linked strategy"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
