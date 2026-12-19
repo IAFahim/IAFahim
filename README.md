@@ -5,12 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-21 Asia/Dhaka -->
+<!-- date: 2024-11-23 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/4d94fb042db7bde1556df1932bdc4d2be427aa08"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-21 · Eternally-Spiritbound: Adjusting toon colors and lighting in a village render"></a>
-<a href="https://github.com/IAFahim/Foundation/commit/4a9d44966177cf2a2071f37fc78d2f05a876ecc9"><img src="assets/repo-gallery/iafahim-foundation.png" width="220" alt="2024-11-21 · Foundation: Correcting the runtime touch-input wrapper type"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/d171fd74c308d20957be41379d7691b131c0f691"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-23 · Eternally-Spiritbound: Correcting the materials on existing game boat models"></a>
+<a href="https://github.com/IAFahim/Arty/commit/cea4887013982a8ca3f456c0d50815eeea1eeced"><img src="assets/repo-gallery/iafahim-arty.png" width="220" alt="2024-11-23 · Arty: First poster project with Illustrator sources and PNG exports"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
