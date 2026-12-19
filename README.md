@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/461da7b06b9893337496608abf24f17ffb6cf305/Assets/_Root/Scripts/Controllers/Runtime/TarpDamage.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Warning, moving active hitbox, and cooldown for an animated game hazard"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/cd6c75cdd4c96a97acf10c157444de3306a065e6/Assets/_Root/Scripts/Controllers/Runtime/Ropes/Rope2D.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="A 2D rope bending around a block between its anchor and player"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
