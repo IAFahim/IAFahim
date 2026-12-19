@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-01-13 Asia/Dhaka -->
+<!-- date: 2025-01-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Periodic-Table/commit/ce794076cbfabba0ff2217505b58a9f1622077d9"><img src="assets/repo-gallery/periodic-table.png" width="220" alt="2025-01-13 · Periodic-Table: Pair of specimen cards for the first editable hydrogen and helium data records."></a>
+<a href="https://github.com/IAFahim/Periodic-Table/commit/70ce6cfebae27f5bf00fcdb1cb65131641632ca9"><img src="assets/repo-gallery/periodic-table.png" width="220" alt="2025-01-14 · Periodic-Table: Three timed dispensers depict configurable spawn windows for proton, neutron and electron prefabs."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
