@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-12-27 Asia/Dhaka -->
+<!-- date: 2024-12-28 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/GameWorld/commit/83bda25e1a77fedd6e12da3cb6825366bf20a4e9"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-27 · GameWorld: GameWorld: ordered main-entity selection prototype with enableable tags"></a>
+<a href="https://github.com/IAFahim/GameWorld/commit/34cc9a48453963b1aa5b6c39acb830f568107a72"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-28 · GameWorld: GameWorld: the highest enabled stack entry becomes the main entity reference"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
