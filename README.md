@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-03 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/3a65e63b4e010478de86a3149b4a83e9b4247869"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-03 · Hold: Added configurable movement easing with curve, wrap and reverse settings."></a>
+<!-- date: 2025-07-04 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/748dac75918e1788034231bf6915ef7c5179f882"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-04 · Hold: Split eased movement into authored endpoints, group updates and an entity timer."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
