@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-25 Asia/Dhaka -->
+<!-- date: 2024-10-26 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/430b6ec323feabe98bd480ab02096f458f572eaf"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-25 · Eternally-Spiritbound: Prototype for proximity detection and a pooled confirmation prompt"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/176dc55674e0a3b2feb3e657adc3e1c08af02978"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-26 · Eternally-Spiritbound: Simplified interaction detection that resolves to one root object"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
