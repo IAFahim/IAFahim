@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-28 Asia/Dhaka -->
+<!-- date: 2024-08-29 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/05e431c6e1bdaac17d1fdd784cb33f13a0489393"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-28 · Soul: crop-field initialization, planting grid resets, and particle loading"></a>
+<a href="https://github.com/IAFahim/Soul/commit/f0cb9b6d3b4f39604bd031d7efaea0c51a9406b0"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-29 · Soul: configurable crop conversion tables, yield, and production timing"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
