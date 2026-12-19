@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/3d9f2fa05e8fef87f5677c38d3c9bb4e01c91aa0"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-12 · Soul: seed and crop assets and early weight-aware inventory work"></a>
+<a href="https://github.com/IAFahim/Soul/commit/202b2a0ae25c7e58b9a53b993c5216e1c4e19e86"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-13 · Soul: simpler item drops and worker-time requirements for levels"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
