@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-20 Asia/Dhaka -->
+<!-- date: 2024-08-21 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/795e22f84b533c5559c77d3da273ca15348f76b8"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-20 · Soul: inventory change events, weight limits, and reward notices"></a>
+<a href="https://github.com/IAFahim/Soul/commit/1f0be1287deb598836099d2098d4c493c3d85f84"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-21 · Soul: camera-facing crop-field info panels"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
