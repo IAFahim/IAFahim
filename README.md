@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-01-24 Asia/Dhaka -->
+<!-- date: 2025-01-27 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/ECSCoreAndReaction/commit/3f5b70c4393917a6d0d23690814e67aa1a7fdbd5"><img src="assets/repo-gallery/ecscoreandreaction.png" width="220" alt="2025-01-24 · ECSCoreAndReaction: Two plug-in parts depict adding the Core and Physics dependencies to the new ECS project."></a>
+<a href="https://github.com/IAFahim/directory_contents/commit/4e851e7f17cb2cf4fa715e9c79fb5f34e562842a"><img src="assets/repo-gallery/directory-contents.png" width="220" alt="2025-01-27 · directory_contents: Nested document compartments depict collecting and sorting PDF paths into grouped JSON."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
