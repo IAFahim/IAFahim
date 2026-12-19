@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-03-23 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-03-28 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/cbc05731e80c1e68ea7eecabfead7dbb221a7b30"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-03-23 (Asia/Dhaka) · Metro-Hustle: Set up two Unity subscenes and debug time-scale input bindings."></a>
-<a href="https://github.com/IAFahim/code_force_python/commit/d1cf969ba6e9ee151e8bf9c9129f33e8fee4f9fe"><img src="assets/repo-gallery/code-force-python.png" width="220" alt="2025-03-23 (Asia/Dhaka) · code_force_python: Tested repeated percentage growth in a notebook."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/8a77002a7bec2d2da64f9176f92fba48946f27df"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-03-28 (Asia/Dhaka) · Metro-Hustle: Initial Unity character movement test along X."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
