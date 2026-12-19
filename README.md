@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-15 Asia/Dhaka -->
+<!-- date: 2024-11-16 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/9047c4cce5d697991c357bd4ecafb353feefa64e"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-15 · Eternally-Spiritbound: Connected shop controller and tab controls"></a>
-<a href="https://github.com/IAFahim/Test-Modeling/commit/d2b902e4f2394a413d38f829ed2c6224bea42e0a"><img src="assets/repo-gallery/iafahim-test-modeling.png" width="220" alt="2024-11-15 · Test-Modeling: Consolidated the existing village scene and asset folders and updated build and package settings"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/315311bd711d67c137da67996a88fc7de0f274b5"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-16 · Eternally-Spiritbound: Grid-based seed placement and crop growth logic"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
