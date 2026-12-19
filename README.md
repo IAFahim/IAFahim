@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/e396f68001f04186265ffb077f47bb8232c4deca"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-28 · Eternally-Spiritbound-RE · Character switching, camera follow, and input refactoring"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/dc6c717428eaab69fa4249ca8b24a1755bc3d2d2"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-30 · Eternally-Spiritbound-RE · Input provider and consumer split, camera and editor changes"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
