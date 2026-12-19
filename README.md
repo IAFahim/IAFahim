@@ -5,12 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-03-14 Asia/Dhaka -->
+<!-- date: 2024-03-15 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/f1701647b57071d70424c20c91dbe3db9a0196b7/Assets/_Root/Scripts/Controllers/TopDownController2D.cs"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Top-down 2D input and moving-platform scaffolding in Eternally Spiritbound RE"></a>
-  <a href="https://github.com/mewlist/Doinject/pull/48"><img src="assets/repo-gallery/mewlist-doinject.png" width="220" alt="Doinject merged four C# code-fence annotations in the README"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/f2765d81de331d167f0c828990048a165a4829cf/Assets/_Root/Scripts/Controllers/TopDownController2D.cs#L23-L57"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="Horizontal and vertical input now drive the movement value read by the 2D physics controller"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
