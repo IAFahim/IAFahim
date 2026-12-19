@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-31 Asia/Dhaka -->
+<!-- date: 2024-09-01 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/53cf8423e891ce65b7b9bb6107093881ecd03ac8"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-31 · Soul: seasonal shop listings and per-item price lookup"></a>
+<a href="https://github.com/IAFahim/Soul/commit/001e81b57efbe4724466fb40ded717527e0c511f"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-01 · Soul: egg production, selection fixes, and loaded particle effects"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
