@@ -5,12 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-07 Asia/Dhaka -->
+<!-- date: 2024-09-08 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/2597ec4b51cced6503c4eba16c0f5e55508808b4"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-07 · Soul: 2D movement and effect-consumer rework"></a>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/38b2ae863d50963d87489fbf90bfb68136860964"><img src="assets/repo-gallery/eternally-spiritbound.png" width="220" alt="2024-09-07 · Eternally-Spiritbound: 2D input, scene template, and freeze-effect setup"></a>
+<a href="https://github.com/IAFahim/Soul/commit/5a5f15fdb8505f0b200c4504a8e1129114812ff4"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-08 · Soul: crop and egg count popups and progress indicator groundwork"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/e29ab250c9dcffb22a13ce569624d1ceb4027c82"><img src="assets/repo-gallery/eternally-spiritbound.png" width="220" alt="2024-09-08 · Eternally-Spiritbound: basic scenes and Android build setup"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
