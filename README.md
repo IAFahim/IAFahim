@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-18 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/SH/commit/f253d3272e9f5bd383e2c59a76677d95d20992a0"><img src="assets/repo-gallery/sh.png" width="220" alt="2025-07-18 · SH: Desktop clipboard selection converted to spoken audio"></a>
+<!-- date: 2025-07-19 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/86a9210a232bcb0392f7fd61ee8b7547e4ce3e73"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-19 · Hold: Touch movement and stepped poses on a smooth positional path"></a>
+<a href="https://github.com/IAFahim/cses/commit/528a1edd6dd5f6d9438af19f2a8d3ae25431899a"><img src="assets/repo-gallery/cses.png" width="220" alt="2025-07-19 · cses: Python exercises on making an increasing array and finding repeated runs"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
