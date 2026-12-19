@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-05-07 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/0f5699247051c81fa2096415972e35f6a9281522"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-07 · Metro-Hustle: Integrated starter menus, localization bundles and camera-independent controls into the test scene."></a>
+<!-- date: 2025-05-08 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/19e492877f9113c01c886766d27498b5dc0b5cc7"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-05-08 · Metro-Hustle: Connected the health text to the Game screen and tested it with placeholder values."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
