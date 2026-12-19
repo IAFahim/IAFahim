@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-05 Asia/Dhaka -->
+<!-- date: 2024-11-06 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/718577e9ce9cd43f19dc9e68a1aed1272374f107"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-05 · Eternally-Spiritbound: Added a towboat prefab and began wiring it to a pricing asset."></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/29ae1fb3971095f0768515ceebadcccb84f00881"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-06 · Eternally-Spiritbound: Boat-shop UI layout prototype"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
