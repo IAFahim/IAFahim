@@ -5,12 +5,12 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-16 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-04-18 (Asia/Dhaka) -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/46cde3ab651a47f518e84a23dba638a7b1a7cd2a"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-16 (Asia/Dhaka) · Metro-Hustle: Metro-Hustle: a dedicated module defines visible spawn points while old sample assets are removed."></a>
-<a href="https://github.com/IAFahim/NZCore/commit/531f6bd29283694376ead0d7474b0f6ac8c9893f"><img src="assets/repo-gallery/nzcore.png" width="220" alt="2025-04-16 (Asia/Dhaka) · NZCore: NZCore: a documentation pull request added C# syntax highlighting and cleaned up README headings."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/a9308046877c8dc49a8b480e968abc87c1231067"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-18 · Metro-Hustle: Modular building pieces, metro coaches and platform props were added, alongside camera and scene setup."></a>
+<a href="https://github.com/IAFahim/Foundation/commit/fa9038b755d92f2c31ee8352107365bd23a30ceb"><img src="assets/repo-gallery/iafahim-foundation.png" width="220" alt="2025-04-18 · Foundation: The editor and runtime update replaced DebugDraw with ImGizmos and added sorting-layer controls."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
