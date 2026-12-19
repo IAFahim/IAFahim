@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-09 Asia/Dhaka -->
+<!-- date: 2024-09-10 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/c5fba6ca0db87dd5abcdf37baf24148f0a553b99"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-09 · Soul: seed capacity indicators, reward fixes, and audio settings"></a>
+<a href="https://github.com/IAFahim/Soul/commit/caac0f6f891b891fb1eaec2725dc744a3f235898"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-10 · Soul: seasonal shop updates, crop fixes, and growth timers"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
