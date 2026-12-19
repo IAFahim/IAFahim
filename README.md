@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-11-17 Asia/Dhaka -->
+<!-- date: 2024-11-18 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/f2c4dfdf14e889d9d68ec3041a844e778f6ee911"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-17 · Eternally-Spiritbound: GPU-instanced crop rendering in the farming prototype"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/ba02100cb7479c038d3ac2970ab6b4d02aca5adf"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-11-18 · Eternally-Spiritbound: Crop interaction prototype with a marker following the drag"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
