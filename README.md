@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-17 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/991ea7f2eea4336a5d85fb1dab8efe03154a493e"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-17 · Hold: Kinematic character setup with grounded input and an orbit camera"></a>
+<!-- date: 2025-07-18 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/SH/commit/f253d3272e9f5bd383e2c59a76677d95d20992a0"><img src="assets/repo-gallery/sh.png" width="220" alt="2025-07-18 · SH: Desktop clipboard selection converted to spoken audio"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
