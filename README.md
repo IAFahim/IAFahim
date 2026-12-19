@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-08-26 Asia/Dhaka -->
+<!-- date: 2024-08-27 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/db80049f89e9dbe041ca5e168973adfb06884119"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-26 · Soul: per-item inventory limits and crop-field seed-drop handling"></a>
+<a href="https://github.com/IAFahim/Soul/commit/4361336cb7f4dfa948f7cd929a6c67508d65b08e"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-27 · Soul: single drop handling, reusable animation curves, and optional crop particles"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
