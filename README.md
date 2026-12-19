@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-30 Asia/Dhaka -->
+<!-- date: 2024-10-31 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/05d66deda684a6d9d1ee52de025c0f7050a50f31"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-30 · Eternally-Spiritbound: Compass removal and Heart framework integration"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/0768fdb106d861d3607c30a368943559dd9d3ac5"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-31 · Eternally-Spiritbound: Boat targeting and obstacle-aware steering wired into the enemy prefab."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
