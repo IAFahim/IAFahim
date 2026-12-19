@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-03-21 Asia/Dhaka -->
+<!-- date: 2024-08-14 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/202b2a0ae25c7e58b9a53b993c5216e1c4e19e86"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-13 · Soul: simpler item drops and worker-time requirements for levels"></a>
+<a href="https://github.com/IAFahim/Soul/commit/5d9d5560acd996920dac9f83aa533fe296d4e7b8"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-08-14 · Soul: crop-field levels, coin costs, and drag-and-drop previews"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
