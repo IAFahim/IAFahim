@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-15 Asia/Dhaka -->
+<!-- date: 2024-09-16 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Soul/commit/b03174702be0e2f791348c4c7c58b51e557da177"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-15 · Soul: Crop XP, expandable stats and building upgrade-preview work"></a>
+<a href="https://github.com/IAFahim/Soul/commit/37b82c83b7b6b1e3a477edb885a980895891b1e9"><img src="assets/repo-gallery/iafahim-soul.png" width="220" alt="2024-09-16 · Soul: Seasonal buy-and-sell shop and farm weight and worker views"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
