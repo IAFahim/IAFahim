@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-10 (Asia/Dhaka) Asia/Dhaka -->
+<!-- date: 2025-04-11 (Asia/Dhaka) Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/719b59acb96ddef78fdb92d6b22ff8e4cc62f14b"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-10 (Asia/Dhaka) · Metro-Hustle: Metro-Hustle: the player follows a linked baked spline through its authored knots."></a>
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/67274eee59798b29dc4d1a6bb9f22da8aa3aa748"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-11 (Asia/Dhaka) · Metro-Hustle: Metro-Hustle: indexed splines, parallel path evaluation and speed scaled by path length."></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
