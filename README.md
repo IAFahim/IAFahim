@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-04-21 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Metro-Hustle/commit/280e82a9139f373e9161f312dbab7d8f388b3f5e"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-21 · Metro-Hustle: Updated the Kolkata spline scene and building-spawn setup."></a>
-<a href="https://github.com/IAFahim/Spin-Dependent_Lateral_Forces/commit/b0314f4ea85f397e12d2f2a8f55a58d4508e8aea"><img src="assets/repo-gallery/spin-dependent-lateral-forces.png" width="220" alt="2025-04-21 · Spin-Dependent Lateral Forces: Added a zoom-out clip and revised the Unity camera timeline."></a>
+<!-- date: 2025-04-22 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Metro-Hustle/commit/83cf027a1ea70f3a3e0ad466bad3d79f4144cb24"><img src="assets/repo-gallery/metro-hustle.png" width="220" alt="2025-04-22 · Metro-Hustle: Added Unity Animation Rigging, updated the animation scene, and revised the Android build workflow."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
