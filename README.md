@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-05 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/81e35a9f0ef4354c98dc62f1474962fcb553e50c"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-05 · Hold: Authored ordered movement stages with position waypoints, rotation, scale and per-step timing."></a>
+<!-- date: 2025-07-06 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/bb0db0c8a7776b0f1d32124c0d285904675744ff"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-06 · Hold: Added independent X, Y and Z movement easing and a combined vector path."></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
