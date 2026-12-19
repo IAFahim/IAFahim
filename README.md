@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-09-30 Asia/Dhaka -->
+<!-- date: 2024-10-01 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/68104aac1f77dcc440636a6087988e3df81978d9"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-09-30 · Eternally-Spiritbound: Composing entity stat modifiers from a base, a rate and an additive value"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/aa45a7b28f367a91c97f787d3580a73f1cce7887"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-01 · Eternally-Spiritbound: Named game-entity identifiers, vitality stats, and critical-hit feedback"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
