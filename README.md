@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-10-19 Asia/Dhaka -->
+<!-- date: 2024-10-20 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/e951bc1b8b44137fae7075487e52541a4c40fe83"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-19 · Eternally-Spiritbound: Stacked camera focus and a dock shop interaction sign"></a>
+<a href="https://github.com/IAFahim/Eternally-Spiritbound/commit/59bbf8ecd81a438cc57c8b28a49e983359c7bb05"><img src="assets/repo-gallery/iafahim-eternally-spiritbound.png" width="220" alt="2024-10-20 · Eternally-Spiritbound: Boat control handoff and target-following steering"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
