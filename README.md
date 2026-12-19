@@ -9,7 +9,7 @@
 ## Repositories today
 
 <p>
-  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/blob/e98eb3bb86972b79abb7714787c2a9ea35e295fc/Assets/_Root/Scenes/Testing.unity"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-12 · Eternally-Spiritbound-RE · Bridge and cottage added to the test scene"></a>
+  <a href="https://github.com/IAFahim/Eternally-Spiritbound-RE/commit/df4b5a8e6bc93723dc4cd3f59dcf39236ac2f328"><img src="assets/repo-gallery/iafahim-eternally-spiritbound-re.png" width="220" alt="2024-05-13 · Eternally-Spiritbound-RE · Flask and book sprites added to the prototype"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
