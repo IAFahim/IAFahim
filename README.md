@@ -5,11 +5,11 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2024-12-28 Asia/Dhaka -->
+<!-- date: 2024-12-29 Asia/Dhaka -->
 ## Repositories today
 
 <p>
-<a href="https://github.com/IAFahim/GameWorld/commit/34cc9a48453963b1aa5b6c39acb830f568107a72"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-28 · GameWorld: GameWorld: the highest enabled stack entry becomes the main entity reference"></a>
+<a href="https://github.com/IAFahim/GameWorld/commit/c0340d1370e04d640df8c51c2ca648ad9d448abe"><img src="assets/repo-gallery/gameworld.png" width="220" alt="2024-12-29 · GameWorld: GameWorld: modular input routes the selected boat to an initial movement direction"></a>
 </p>
 <!-- profile-repo-gallery:end -->
 
