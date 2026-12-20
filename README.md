@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-26 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/0f1e63721ac9fd846a2047b82824f3680d75944e"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-26 · Hold: Added a pause screen and wired its resume controls"></a>
+<!-- date: 2025-08-27 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/GraphDB/commit/a3066866fc4ef18cfcae0b2ffc2cf59522a894ec"><img src="assets/repo-gallery/graphdb.png" width="220" alt="2025-08-27 · GraphDB: Prototyped click-to-plant crops and revised ECS graph lookups"></a>
+<a href="https://github.com/IAFahim/Hold/pull/43"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-27 · Hold: Integrated the previously built pause-menu branch into main"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
