@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-18 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/99b4e649c1813336ba05096abfba52e99d1e9915"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-18 · Hold: Added a four-button navigation bar and built the moving selection animation"></a>
+<!-- date: 2025-08-19 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/dcf8ab4b1e3df458d0d18963180026d0c055efa3"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-19 · Hold: Added metro rail and station assets and revised scene loading"></a>
+<a href="https://github.com/IAFahim/Fanta/commit/2b4221444fd43e131f9e0bee3b539e03cba930ae"><img src="assets/repo-gallery/fanta.png" width="220" alt="2025-08-19 · Fanta: Added a screencast link to the README"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
