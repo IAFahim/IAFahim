@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-21 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/0df47a724bf11f5dac4f3205f0aac454eded5f2e"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-21 · Hold: Normal animation transitions and stepped poses inside a steady state"></a>
+<!-- date: 2025-07-23 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Traffic-Toolkit-DOTS/commit/f65d831d5b946f3f5be6c0c8427d2b48fe41e0e2"><img src="assets/repo-gallery/traffic-toolkit-dots.png" width="220" alt="2025-07-23 · Traffic-Toolkit-DOTS: Unity traffic editor clears a selected entity that no longer exists"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
