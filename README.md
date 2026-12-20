@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-12 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/pull/39"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-12 · Hold: Prototype assets integrated in PR 39"></a>
-<a href="https://github.com/IAFahim/unity-top-down-vision/commit/7048e10dc24823717cd3f4aeaf6df707e42abf1e"><img src="assets/repo-gallery/unity-top-down-vision.png" width="220" alt="2025-08-12 · Unity Top Down Vision: Added a visual demo to the README"></a>
+<!-- date: 2025-08-13 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/bb88a6f5d8c729e4ae89defeac9073d46acce70d"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-13 · Hold: Wired a prototype mission screen to the scene and location"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
