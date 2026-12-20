@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-10 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/dcc6c1110f728c8e5bb6bcf04b2c04b3529b9c4a"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-10 · Hold: Joystick dead zone and mission name baking"></a>
+<!-- date: 2025-08-12 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/pull/39"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-12 · Hold: Prototype assets integrated in PR 39"></a>
+<a href="https://github.com/IAFahim/unity-top-down-vision/commit/7048e10dc24823717cd3f4aeaf6df707e42abf1e"><img src="assets/repo-gallery/unity-top-down-vision.png" width="220" alt="2025-08-12 · Unity Top Down Vision: Added a visual demo to the README"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
