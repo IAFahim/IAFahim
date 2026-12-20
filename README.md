@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-07 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/fa4a7e50db7e9a0ab5593aee9876b53b19ace3ea"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-07 · Hold: Schema spreadsheet editing and timer ranges"></a>
+<!-- date: 2025-08-08 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/88052eca0c77911a5574257235d1cefeb280ec41"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-08 · Hold: UI Toolkit joystick and mission schema editor controls"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
