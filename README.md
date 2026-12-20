@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-03 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/a55fe44760d17ea969998271215ba5e501b3ec66"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-03 · Hold: Linking integer and floating-point goals in mission data"></a>
+<!-- date: 2025-08-04 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/2ec21c015cd922d797017f15b1216b2afe499743"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-04 · Hold: Separating integer and floating-point mission reward schemas"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
