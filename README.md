@@ -1,7 +1,7 @@
 <!-- profile-progress-portrait:start -->
 ## From the workshop
 
-![On a model-maker’s bench, a tiny walker passes three clinic shelves beside a façade study with two recessed upper windows.](assets/progress-portrait.png)
+![On a model-maker’s bench, a tiled Puthia bungalow stands beside a Bogura milk collection centre with a receiving canopy and ramp.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
