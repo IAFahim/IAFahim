@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-16 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/14a2cb0a0441386545cefe8c427a848fddce3c96"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-16 · Hold: Prototyped a hex terrain editor and world map, and wired touch joystick movement"></a>
+<!-- date: 2025-08-17 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/b0a96754403ae6a1a03afe253454d9ee5928a37d"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-17 · Hold: Separated hex terrain layers into editable assets with per-tile heights and CSV import and export"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
