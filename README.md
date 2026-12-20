@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-25 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/2fb8041b339f7b12aebc5c57d3cc9bb0e496d9b9"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-25 · Hold: 3D UI scene camera frames a prototype track plane"></a>
+<!-- date: 2025-07-26 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/dc4c9be4f49620a0e35780cbd15ed5cf9748eda1"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-26 · Hold: Prototype scene grid surface and object placement"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
