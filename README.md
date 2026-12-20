@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-26 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/dc4c9be4f49620a0e35780cbd15ed5cf9748eda1"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-26 · Hold: Prototype scene grid surface and object placement"></a>
+<!-- date: 2025-07-27 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/7017538a90fc24e0b94913590969f56be8128476"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-27 · Hold: Adds a line renderer to the prototype track scene"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
