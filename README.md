@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-08 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/88052eca0c77911a5574257235d1cefeb280ec41"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-08 · Hold: UI Toolkit joystick and mission schema editor controls"></a>
+<!-- date: 2025-08-09 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/654ba8b79591f18c2d0fbb676bbd115c2b670a91"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-09 · Hold: Dynamic joystick controls and the mission asset graph"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
