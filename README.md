@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-27 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/7017538a90fc24e0b94913590969f56be8128476"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-27 · Hold: Adds a line renderer to the prototype track scene"></a>
+<!-- date: 2025-07-28 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Fanta/commit/432686da4975e0a297855643e157c9917dff1013"><img src="assets/repo-gallery/fanta.png" width="220" alt="2025-07-28 · Fanta: First Unity conveyor belt movement prototype"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
