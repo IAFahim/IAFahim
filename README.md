@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-25 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/GraphDB/commit/58738022fcf33fa7112d4926afeac30f78659abf"><img src="assets/repo-gallery/graphdb.png" width="220" alt="2025-08-25 · GraphDB: Ordered graph links and added incoming and outgoing lookup tests"></a>
-<a href="https://github.com/IAFahim/Hold/commit/cf687b19dfaa944ae25206cfe2e3de6e7c1dc97e"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-25 · Hold: Updated mission selection and added a companion prototype"></a>
+<!-- date: 2025-08-26 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/0f1e63721ac9fd846a2047b82824f3680d75944e"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-26 · Hold: Added a pause screen and wired its resume controls"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
