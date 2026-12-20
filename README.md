@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-04 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/2ec21c015cd922d797017f15b1216b2afe499743"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-04 · Hold: Separating integer and floating-point mission reward schemas"></a>
+<!-- date: 2025-08-05 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/5dfb7f3ba1c501c8f4177e211d04b87ae0180526"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-05 · Hold: Baked platform geometry, a test mission parcel, and particle assets"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
