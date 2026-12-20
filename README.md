@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-15 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/af891f8dc20b99fa10b86a4a1fc82c9df83421bb"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-15 · Hold: Added a stat schema editor and Air Max Speed, and connected distance data to the game UI"></a>
+<!-- date: 2025-08-16 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/14a2cb0a0441386545cefe8c427a848fddce3c96"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-16 · Hold: Prototyped a hex terrain editor and world map, and wired touch joystick movement"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
