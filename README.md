@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-09 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/654ba8b79591f18c2d0fbb676bbd115c2b670a91"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-09 · Hold: Dynamic joystick controls and the mission asset graph"></a>
+<!-- date: 2025-08-10 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/dcc6c1110f728c8e5bb6bcf04b2c04b3529b9c4a"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-10 · Hold: Joystick dead zone and mission name baking"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
