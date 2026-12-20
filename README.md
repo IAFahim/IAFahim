@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-01 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/6a18940cd6696c4b9627d871c0d8506d40e0b46e"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-01 · Hold: Corrected camera direction and a timed game trigger prototype"></a>
+<!-- date: 2025-08-02 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/c609ff1fb9d8096ae8008a6b9bd4e5667767c329"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-02 · Hold: Automatic ledge grabbing"></a>
+<a href="https://github.com/temirlanzholdoshbekuulu/Onet-connect-animal-clone/commit/a5c5286db986d6a6ebd691572a17ff18ed556408"><img src="assets/repo-gallery/onet-connect-animal-clone.png" width="220" alt="2025-08-02 · Onet-connect-animal-clone: Public contribution to matching hints and game audio"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
