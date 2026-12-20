@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-29 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Fanta/commit/f6ba3b604a54e9b627ace7444602086b4a08dd6d"><img src="assets/repo-gallery/fanta.png" width="220" alt="2025-07-29 · Fanta: Ray-selected items move to tanks with logged type counts"></a>
+<!-- date: 2025-07-30 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Fanta/commit/3cbfd33f9e0e92b526ff9bb019c0c3d35bcad3c1"><img src="assets/repo-gallery/fanta.png" width="220" alt="2025-07-30 · Fanta: Reusable sphere object and timed conveyor spawn recipe"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
