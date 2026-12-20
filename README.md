@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-31 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/9f2815e6845b420851abb0faae27f9aa71e27fae"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-31 · Hold: Follow behavior and a new jump pad in the platformer"></a>
+<!-- date: 2025-08-01 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/6a18940cd6696c4b9627d871c0d8506d40e0b46e"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-01 · Hold: Corrected camera direction and a timed game trigger prototype"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
