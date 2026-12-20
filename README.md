@@ -5,10 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-20 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/97a49df5d99843759c121fb83d935832794cc5d2"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-20 · Hold: Discrete ECS animation poses beside smooth movement and bundled inputs"></a>
-<a href="https://github.com/IAFahim/cses/commit/0e10056eddb37ee36332ccda735a320d356bcb24"><img src="assets/repo-gallery/cses.png" width="220" alt="2025-07-20 · cses: Beautiful permutation exercise arranged in alternating number groups"></a>
-<a href="https://github.com/IAFahim/unity-top-down-vision/commit/c5971365b1be7085adf08205d6a5ba85a5c970f2"><img src="assets/repo-gallery/unity-top-down-vision.png" width="220" alt="2025-07-20 · unity-top-down-vision: Circle and cone vision overlays after removing an external toolkit dependency"></a>
+<!-- date: 2025-07-21 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/0df47a724bf11f5dac4f3205f0aac454eded5f2e"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-21 · Hold: Normal animation transitions and stepped poses inside a steady state"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
