@@ -5,9 +5,10 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-19 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/86a9210a232bcb0392f7fd61ee8b7547e4ce3e73"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-19 · Hold: Touch movement and stepped poses on a smooth positional path"></a>
-<a href="https://github.com/IAFahim/cses/commit/528a1edd6dd5f6d9438af19f2a8d3ae25431899a"><img src="assets/repo-gallery/cses.png" width="220" alt="2025-07-19 · cses: Python exercises on making an increasing array and finding repeated runs"></a>
+<!-- date: 2025-07-20 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/97a49df5d99843759c121fb83d935832794cc5d2"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-20 · Hold: Discrete ECS animation poses beside smooth movement and bundled inputs"></a>
+<a href="https://github.com/IAFahim/cses/commit/0e10056eddb37ee36332ccda735a320d356bcb24"><img src="assets/repo-gallery/cses.png" width="220" alt="2025-07-20 · cses: Beautiful permutation exercise arranged in alternating number groups"></a>
+<a href="https://github.com/IAFahim/unity-top-down-vision/commit/c5971365b1be7085adf08205d6a5ba85a5c970f2"><img src="assets/repo-gallery/unity-top-down-vision.png" width="220" alt="2025-07-20 · unity-top-down-vision: Circle and cone vision overlays after removing an external toolkit dependency"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
