@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-28 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Fanta/commit/432686da4975e0a297855643e157c9917dff1013"><img src="assets/repo-gallery/fanta.png" width="220" alt="2025-07-28 · Fanta: First Unity conveyor belt movement prototype"></a>
+<!-- date: 2025-07-29 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Fanta/commit/f6ba3b604a54e9b627ace7444602086b4a08dd6d"><img src="assets/repo-gallery/fanta.png" width="220" alt="2025-07-29 · Fanta: Ray-selected items move to tanks with logged type counts"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
