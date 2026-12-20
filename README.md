@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-05 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/5dfb7f3ba1c501c8f4177e211d04b87ae0180526"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-05 · Hold: Baked platform geometry, a test mission parcel, and particle assets"></a>
+<!-- date: 2025-08-06 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/e5189de86cc48ba29c808d1c4c7ea5279a3874be"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-06 · Hold: Mission data, reusable baked schemas, and the connection viewer"></a>
+<a href="https://github.com/IAFahim/CharacterControllerSamples/commit/5f126120435a721cbc0f02bf9d3c659cb1d77104"><img src="assets/repo-gallery/charactercontrollersamples.png" width="220" alt="2025-08-06 · CharacterControllerSamples: Submitted an orbit-camera change for shared read-only physics access"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
