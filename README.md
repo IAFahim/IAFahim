@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-21 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/GraphDB/commit/465e0cc5543d54af302d51b68f7aceb9fe0b866f"><img src="assets/repo-gallery/graphdb.png" width="220" alt="2025-08-21 · GraphDB: Baked authored graphs into an ECS asset with incoming and outgoing link tables"></a>
+<!-- date: 2025-08-22 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/GraphDB/commit/466a1b30222e9d0ecb07951f2080c278b9fa9967"><img src="assets/repo-gallery/graphdb.png" width="220" alt="2025-08-22 · GraphDB: Moved existing graph queries into a separate extension module"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
