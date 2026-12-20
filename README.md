@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-17 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/b0a96754403ae6a1a03afe253454d9ee5928a37d"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-17 · Hold: Separated hex terrain layers into editable assets with per-tile heights and CSV import and export"></a>
+<!-- date: 2025-08-18 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/99b4e649c1813336ba05096abfba52e99d1e9915"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-18 · Hold: Added a four-button navigation bar and built the moving selection animation"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
