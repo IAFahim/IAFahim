@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-14 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/87df3bba8079a1d19de5f6ef47b862e8bc9d446f"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-14 · Hold: Prototyped mission settings and connected the gameplay screen and inputs"></a>
+<!-- date: 2025-08-15 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/af891f8dc20b99fa10b86a4a1fc82c9df83421bb"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-15 · Hold: Added a stat schema editor and Air Max Speed, and connected distance data to the game UI"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
