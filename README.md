@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-22 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/GraphDB/commit/466a1b30222e9d0ecb07951f2080c278b9fa9967"><img src="assets/repo-gallery/graphdb.png" width="220" alt="2025-08-22 · GraphDB: Moved existing graph queries into a separate extension module"></a>
+<!-- date: 2025-08-23 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/GraphDB/commit/a194f9fcd72e805645fc4a4c094593c585a2b917"><img src="assets/repo-gallery/graphdb.png" width="220" alt="2025-08-23 · GraphDB: Updated graph data and imported a force-graph editor module"></a>
+<a href="https://github.com/ElmarJ/geojsoncitybuilder.devenv/pull/1"><img src="assets/repo-gallery/geojsoncitybuilder-devenv.png" width="220" alt="2025-08-23 · GeoJSON City Builder: Opened a pull request to reconcile Unity package dependencies"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
