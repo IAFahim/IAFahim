@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-20 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/GraphDB/commit/81a6c936efe1c5151ed8006e5cc3f16424e15a68"><img src="assets/repo-gallery/graphdb.png" width="220" alt="2025-08-20 · GraphDB: Built a linked mission, quest and objective editor prototype that generates game-data assets"></a>
+<!-- date: 2025-08-21 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/GraphDB/commit/465e0cc5543d54af302d51b68f7aceb9fe0b866f"><img src="assets/repo-gallery/graphdb.png" width="220" alt="2025-08-21 · GraphDB: Baked authored graphs into an ECS asset with incoming and outgoing link tables"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
