@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-19 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/dcf8ab4b1e3df458d0d18963180026d0c055efa3"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-19 · Hold: Added metro rail and station assets and revised scene loading"></a>
-<a href="https://github.com/IAFahim/Fanta/commit/2b4221444fd43e131f9e0bee3b539e03cba930ae"><img src="assets/repo-gallery/fanta.png" width="220" alt="2025-08-19 · Fanta: Added a screencast link to the README"></a>
+<!-- date: 2025-08-20 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/GraphDB/commit/81a6c936efe1c5151ed8006e5cc3f16424e15a68"><img src="assets/repo-gallery/graphdb.png" width="220" alt="2025-08-20 · GraphDB: Built a linked mission, quest and objective editor prototype that generates game-data assets"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
