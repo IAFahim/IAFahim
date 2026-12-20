@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-13 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/bb88a6f5d8c729e4ae89defeac9073d46acce70d"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-13 · Hold: Wired a prototype mission screen to the scene and location"></a>
+<!-- date: 2025-08-14 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/87df3bba8079a1d19de5f6ef47b862e8bc9d446f"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-14 · Hold: Prototyped mission settings and connected the gameplay screen and inputs"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
