@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-30 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Fanta/commit/3cbfd33f9e0e92b526ff9bb019c0c3d35bcad3c1"><img src="assets/repo-gallery/fanta.png" width="220" alt="2025-07-30 · Fanta: Reusable sphere object and timed conveyor spawn recipe"></a>
+<!-- date: 2025-07-31 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/9f2815e6845b420851abb0faae27f9aa71e27fae"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-31 · Hold: Follow behavior and a new jump pad in the platformer"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
