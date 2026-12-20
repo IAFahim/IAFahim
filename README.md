@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-24 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/c00c9424e6c967e3172baff8dae5813d5aa33fd5"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-24 · Hold: Ground to sliding state and dedicated slide clip"></a>
+<!-- date: 2025-07-25 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/2fb8041b339f7b12aebc5c57d3cc9bb0e496d9b9"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-25 · Hold: 3D UI scene camera frames a prototype track plane"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
