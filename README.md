@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-07-23 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Traffic-Toolkit-DOTS/commit/f65d831d5b946f3f5be6c0c8427d2b48fe41e0e2"><img src="assets/repo-gallery/traffic-toolkit-dots.png" width="220" alt="2025-07-23 · Traffic-Toolkit-DOTS: Unity traffic editor clears a selected entity that no longer exists"></a>
+<!-- date: 2025-07-24 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/c00c9424e6c967e3172baff8dae5813d5aa33fd5"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-07-24 · Hold: Ground to sliding state and dedicated slide clip"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
