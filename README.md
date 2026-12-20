@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-02 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Hold/commit/c609ff1fb9d8096ae8008a6b9bd4e5667767c329"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-02 · Hold: Automatic ledge grabbing"></a>
-<a href="https://github.com/temirlanzholdoshbekuulu/Onet-connect-animal-clone/commit/a5c5286db986d6a6ebd691572a17ff18ed556408"><img src="assets/repo-gallery/onet-connect-animal-clone.png" width="220" alt="2025-08-02 · Onet-connect-animal-clone: Public contribution to matching hints and game audio"></a>
+<!-- date: 2025-08-03 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Hold/commit/a55fe44760d17ea969998271215ba5e501b3ec66"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-03 · Hold: Linking integer and floating-point goals in mission data"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
