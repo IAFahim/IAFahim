@@ -1,7 +1,5 @@
 <!-- profile-progress-portrait:start -->
-## From the workshop
-
-![On a model-maker’s bench, a tiled Puthia bungalow stands beside a Bogura milk collection centre with a receiving canopy and ramp.](assets/progress-portrait.png)
+![Illustration of a modelmaker's bench with a raised-deck village home, split-level apartments and two-cell brick ruin, inspired by current draft movement checks and engineering work.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
