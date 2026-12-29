@@ -1,5 +1,5 @@
 <!-- profile-progress-portrait:start -->
-![Illustration of a modelmaker's bench with a raised-deck village home, split-level apartments and two-cell brick ruin, inspired by current draft movement checks and engineering work.](assets/progress-portrait.png)
+![A painted workshop of assembled mechanisms, timing gears, repaired joints, a speech waveform and an unfinished model undergoing precision testing.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
