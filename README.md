@@ -1,5 +1,5 @@
 <!-- profile-progress-portrait:start -->
-![A painted workshop of assembled mechanisms, timing gears, repaired joints, a speech waveform and an unfinished model undergoing precision testing.](assets/progress-portrait.png)
+![A kingfisher watches a clockwork train circle a restored loop. A gate stops two identical tokens while a track switch waits in the workshop vise.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
