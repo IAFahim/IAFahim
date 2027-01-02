@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-24 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Ludo/commit/4f1e0d5ea6f1accb72e20d3a033e0e657cc7f640"><img src="assets/repo-gallery/ludo.png" width="220" alt="2025-10-24 · Ludo: renaming the board source file to LudoBoard.cs"></a>
+<!-- date: 2025-10-26 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Ludo-Sharp/commit/b183ac80416af501b7e5fd33a86d997e0ee343ef"><img src="assets/repo-gallery/ludo-sharp.png" width="220" alt="2025-10-26 · Ludo-Sharp: package tests for leaving base and blocked starts"></a>
+<a href="https://github.com/IAFahim/LudoLoop/commit/1df884f2d68abbc65adeff732952fc4d2375c54e"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-26 · LudoLoop: setting up local and online game state"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
