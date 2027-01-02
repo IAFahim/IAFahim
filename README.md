@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-18 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LudoLoop/commit/dbb082c38455df668ae757100658f52fc0cc41a5"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-18 · LudoLoop: retiring the old client"></a>
+<!-- date: 2025-10-19 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LudoLoop/commit/07a7530d01346072a5778530ca74cd77c39b0e96"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-19 · LudoLoop: connecting the game client to the server"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
