@@ -5,8 +5,10 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-03 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LimitedShape/commit/b140c1e4e5f994c471946c71765c34ee336da7fa"><img src="assets/repo-gallery/limitedshape.png" width="220" alt="2025-09-03 · LimitedShape: Editor preview of electron shells and particles"></a>
+<!-- date: 2025-09-04 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/com.bovinelabs/commit/c1546c7875cd88e8d8c02d4c134e7c66596008f0"><img src="assets/repo-gallery/com-bovinelabs.png" width="220" alt="2025-09-04 · com.bovinelabs: Android build settings for custom physics and entities"></a>
+<a href="https://github.com/IAFahim/LimitedShape/commit/0398aed60639bf466a1325dded03970bffb02073"><img src="assets/repo-gallery/limitedshape.png" width="220" alt="2025-09-04 · LimitedShape: Proton and electron physics"></a>
+<a href="https://github.com/IAFahim/ProblemSolvingViz/commit/037db5e6eb091347c3eb456fb7b5ff5662d787de"><img src="assets/repo-gallery/problemsolvingviz.png" width="220" alt="2025-09-04 · ProblemSolvingViz: C# template with segment trees and graph utilities"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
