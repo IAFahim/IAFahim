@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-09 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LodoGameOnline/commit/053f2715500911bebdabeabd0c3f2b858dd01a48"><img src="assets/repo-gallery/lodogameonline.png" width="220" alt="2025-10-09 · LodoGameOnline: StateSmith starter with dimmer states"></a>
+<!-- date: 2025-10-10 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LudoLoop/commit/616031bc61e8678d4eb458e501cafe039cd27972"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-10 · LudoLoop: modular board walls, paths and materials"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
