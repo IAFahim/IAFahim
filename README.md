@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-27 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/PlantUMLDiagramNote/commit/19390b64df08c0e328a0c0ae0fa2ac0b64289a4d"><img src="assets/repo-gallery/plantumldiagramnote.png" width="220" alt="2025-09-27 · PlantUMLDiagramNote: authentication sequence example"></a>
+<!-- date: 2025-09-28 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/ResourceManagementSystems/commit/46d1e94a448fc2c8a67891fe83bba1278d988963"><img src="assets/repo-gallery/resourcemanagementsystems.png" width="220" alt="2025-09-28 · ResourceManagementSystems: Unity resource analysis example"></a>
+<a href="https://github.com/IAFahim/PlantUMLDiagramNote/commit/326f3258dfd229478afcb0a75759f53d43568c8a"><img src="assets/repo-gallery/plantumldiagramnote.png" width="220" alt="2025-09-28 · PlantUMLDiagramNote: solid and dashed interaction arrows"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
