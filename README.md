@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-31 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LastHope/pull/2"><img src="assets/repo-gallery/lasthope.png" width="220" alt="2025-08-31 · LastHope: Merged configurable world-boundary update intervals for resizing"></a>
+<!-- date: 2025-09-01 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/com.bovinelabs/commit/1eae52a8728d89866f9f80662865693237d724fc"><img src="assets/repo-gallery/com-bovinelabs.png" width="220" alt="2025-09-01 · com.bovinelabs: Physics authoring and UI controls for input and volume"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
