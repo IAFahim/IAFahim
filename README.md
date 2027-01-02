@@ -1,5 +1,5 @@
 <!-- profile-progress-portrait:start -->
-![A kingfisher watches a clockwork train circle a restored loop. A gate stops two identical tokens while a track switch waits in the workshop vise.](assets/progress-portrait.png)
+![A kingfisher watches a green engine pull its reattached carriage past a released spring button. An unfinished gear waits in the vise.](assets/progress-portrait.png)
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
