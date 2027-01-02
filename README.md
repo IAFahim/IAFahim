@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-26 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/PlantUMLDiagramNote/commit/d086076fb6662a21a8d4ca7992fbc1d6b01beed7"><img src="assets/repo-gallery/plantumldiagramnote.png" width="220" alt="2025-09-26 · PlantUMLDiagramNote: Solid and dashed sequence arrows"></a>
-<a href="https://github.com/IAFahim/SyntyHumble5/commit/e779dbe332cea9338da65cf9eaa448ac7a4808a9"><img src="assets/repo-gallery/syntyhumble5.png" width="220" alt="2025-09-26 · SyntyHumble5: Town, cars and science-fiction scene collections"></a>
+<!-- date: 2025-09-27 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/PlantUMLDiagramNote/commit/19390b64df08c0e328a0c0ae0fa2ac0b64289a4d"><img src="assets/repo-gallery/plantumldiagramnote.png" width="220" alt="2025-09-27 · PlantUMLDiagramNote: authentication sequence example"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
