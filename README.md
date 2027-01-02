@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-12 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LudoLoop/commit/732a5e0e6c4f091386131589008817e623b4242e"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-12 · LudoLoop: throwing a die and returning it to the hand"></a>
+<!-- date: 2025-10-13 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LudoLoop/commit/400fabdb280b5a9b05397b05ba0d79ca200400c7"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-13 · LudoLoop: tile colors and pawn placement in the offline visualizer"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
