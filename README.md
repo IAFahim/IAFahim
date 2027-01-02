@@ -5,10 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-04 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/com.bovinelabs/commit/c1546c7875cd88e8d8c02d4c134e7c66596008f0"><img src="assets/repo-gallery/com-bovinelabs.png" width="220" alt="2025-09-04 · com.bovinelabs: Android build settings for custom physics and entities"></a>
-<a href="https://github.com/IAFahim/LimitedShape/commit/0398aed60639bf466a1325dded03970bffb02073"><img src="assets/repo-gallery/limitedshape.png" width="220" alt="2025-09-04 · LimitedShape: Proton and electron physics"></a>
-<a href="https://github.com/IAFahim/ProblemSolvingViz/commit/037db5e6eb091347c3eb456fb7b5ff5662d787de"><img src="assets/repo-gallery/problemsolvingviz.png" width="220" alt="2025-09-04 · ProblemSolvingViz: C# template with segment trees and graph utilities"></a>
+<!-- date: 2025-09-05 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Lean/commit/8439833758576cc7c9731e5afdf27cb1d5da8388"><img src="assets/repo-gallery/lean.png" width="220" alt="2025-09-05 · Lean: Read a name, trim trailing whitespace and greet the user"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
