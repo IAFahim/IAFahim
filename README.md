@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-16 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/basic_editor/commit/058bb0ca39582ad934760722cb8db88831ba064d"><img src="assets/repo-gallery/basic-editor.png" width="220" alt="2025-09-16 · basic_editor: Configured single-file export"></a>
+<!-- date: 2025-09-19 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/com.bovinelabs/commit/c582857693cac003548ad637a4bd60e3783ffe30"><img src="assets/repo-gallery/com-bovinelabs.png" width="220" alt="2025-09-19 · com.bovinelabs: Kept the splash screen visible until input"></a>
+<a href="https://github.com/IAFahim/basic_editor/commit/3861aa47a7a5f1a2dc9ae8e4c7d4c7c3a2097c53"><img src="assets/repo-gallery/basic-editor.png" width="220" alt="2025-09-19 · basic_editor: Switched the three code panes to text areas and fixed theme switching"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
