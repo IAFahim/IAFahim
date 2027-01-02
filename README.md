@@ -5,9 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-19 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/com.bovinelabs/commit/c582857693cac003548ad637a4bd60e3783ffe30"><img src="assets/repo-gallery/com-bovinelabs.png" width="220" alt="2025-09-19 · com.bovinelabs: Kept the splash screen visible until input"></a>
-<a href="https://github.com/IAFahim/basic_editor/commit/3861aa47a7a5f1a2dc9ae8e4c7d4c7c3a2097c53"><img src="assets/repo-gallery/basic-editor.png" width="220" alt="2025-09-19 · basic_editor: Switched the three code panes to text areas and fixed theme switching"></a>
+<!-- date: 2025-09-23 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/unity-interview-questions/commit/daffd66ce6f969f5be7421a715d28a251c942ba7"><img src="assets/repo-gallery/unity-interview-questions.png" width="220" alt="2025-09-23 · unity-interview-questions: Synced interview notes and mobile development resources"></a>
+<a href="https://github.com/IAFahim/Onet-connect-animal-clone/commit/2086a97ab13218e39206c95929561ab637937d31"><img src="assets/repo-gallery/onet-connect-animal-clone.png" width="220" alt="2025-09-23 · Onet-connect-animal-clone: Synced audio change and its revert, no net file change"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
