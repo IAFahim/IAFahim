@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-07 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/ProblemSolvingViz/commit/d63225751d6707877294768d455da14f3039f839"><img src="assets/repo-gallery/problemsolvingviz.png" width="220" alt="2025-09-07 · ProblemSolvingViz: Ready, hiking and mandatory rest states"></a>
+<!-- date: 2025-09-09 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/IAFahim"><img src="assets/repo-gallery/iafahim.png" width="220" alt="2025-09-09 · IAFahim: Updated a PDF"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
