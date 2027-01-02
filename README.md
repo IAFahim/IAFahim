@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-28 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Asset-Exploer/commit/96633342e476733e0b744e873a58183a67187d14"><img src="assets/repo-gallery/asset-exploer.png" width="220" alt="2025-08-28 · Asset-Exploer: Started the repository with Unity ignore rules for generated files"></a>
+<!-- date: 2025-08-29 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/GraphBlob/commit/6f5d8d7aca9bfcbb53e2997c114324ba23f010b7"><img src="assets/repo-gallery/graphblob.png" width="220" alt="2025-08-29 · GraphBlob: Started a Unity package with editor and runtime assemblies"></a>
+<a href="https://github.com/IAFahim/LastHope/pull/1"><img src="assets/repo-gallery/lasthope.png" width="220" alt="2025-08-29 · LastHope: Merged min and max bounds for returning objects to the play area"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
