@@ -5,8 +5,10 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-01 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/com.bovinelabs/commit/1eae52a8728d89866f9f80662865693237d724fc"><img src="assets/repo-gallery/com-bovinelabs.png" width="220" alt="2025-09-01 · com.bovinelabs: Physics authoring and UI controls for input and volume"></a>
+<!-- date: 2025-09-02 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/com.bovinelabs/commit/eb3d3ba7b38f560a67d09dbcc7cb965537315788"><img src="assets/repo-gallery/com-bovinelabs.png" width="220" alt="2025-09-02 · com.bovinelabs: Stats, condition types and reaction settings"></a>
+<a href="https://github.com/IAFahim/Farming/commit/921e15fbfd6c38bd700ae07c8cc85b3172d1ca41"><img src="assets/repo-gallery/farming.png" width="220" alt="2025-09-02 · Farming: Input controls, volume and options UI"></a>
+<a href="https://github.com/IAFahim/LimitedShape/commit/08b2061e6dc3757d2026069c49b1e676ffb63c7c"><img src="assets/repo-gallery/limitedshape.png" width="220" alt="2025-09-02 · LimitedShape: Electron, neutron and proton prefabs for an atom model"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
