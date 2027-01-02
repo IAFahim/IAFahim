@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-11 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LudoLoop/commit/e2623b399d2a9ed1e90c1a221252b2914aea1916"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-11 · LudoLoop: pawn spawning and work-in-progress dice rolls"></a>
+<!-- date: 2025-10-12 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LudoLoop/commit/732a5e0e6c4f091386131589008817e623b4242e"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-12 · LudoLoop: throwing a die and returning it to the hand"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
