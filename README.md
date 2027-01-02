@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-14 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LudoLoop/commit/f47658423113a25ef82f4fbfbf99713db9b9b6fe"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-14 · LudoLoop: setting up board state synchronization"></a>
+<!-- date: 2025-10-15 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/ASLTest/commit/f9e9fd343e95f9de433b4dc7b366d4bac8308e28"><img src="assets/repo-gallery/asltest.png" width="220" alt="2025-10-15 · ASLTest: runner animation, water and color controls"></a>
+<a href="https://github.com/IAFahim/LudoLoop/commit/7282377e6cbcb5dc4453b7455325f78612e42f25"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-15 · LudoLoop: connecting game state and pawn updates"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
