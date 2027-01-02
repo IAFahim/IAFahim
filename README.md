@@ -5,11 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-27 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/com.bovinelabs.quill/commit/89fd29cc708a48e85d5ea46fafdc99e556f2f19f"><img src="assets/repo-gallery/com-bovinelabs-quill.png" width="220" alt="2025-10-27 · Quill: Unity Entities drawing package"></a>
-<a href="https://github.com/IAFahim/Ludo-Sharp/commit/8b97bb15161dfdce9f8bee70032df3c28cd61ebe"><img src="assets/repo-gallery/ludo-sharp.png" width="220" alt="2025-10-27 · Ludo-Sharp: separating the board interface"></a>
-<a href="https://github.com/IAFahim/LudoLoop/commit/cec201bd6bf8e3b43ce7ba6246a0ead9b4680a86"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-27 · LudoLoop: predicting token moves and fixing tile lookup"></a>
-<a href="https://github.com/IAFahim/LudoLoop.server/commit/20a36f48accd69331f56081179029bc293847eb3"><img src="assets/repo-gallery/ludoloop-server.png" width="220" alt="2025-10-27 · LudoLoop.server: clearing the rewrite branch"></a>
+<!-- date: 2025-10-28 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LudoLoop/commit/99659f99d7e8f881ff8bbb7664d4e9dfc52ffff0"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-28 · LudoLoop: local gameplay and a computer-controlled player"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
