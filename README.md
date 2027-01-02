@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-29 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LudoLoop/commit/47e2dd54c51b195e6a3237a9ce7232ec5797e164"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-29 · LudoLoop: autoplay chooses a token using weighted moves"></a>
+<!-- date: 2025-10-30 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LudoLoop/commit/bf38a81c830ff6b79877da58431be953bf97d603"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-30 · LudoLoop: controlling token speed and arrival"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
