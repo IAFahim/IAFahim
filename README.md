@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-04 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/Ankur/commit/b8fd59f02d0eb072bf7860679551e8eb7bdd18f9"><img src="assets/repo-gallery/ankur.png" width="220" alt="2025-10-04 · Ankur: localization assets and language tables"></a>
+<!-- date: 2025-10-07 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LodoGameOnline/commit/15dd1fb588a95717f86b58eeb77ce3f364a3287a"><img src="assets/repo-gallery/lodogameonline.png" width="220" alt="2025-10-07 · LodoGameOnline: dice roll and player turn diagrams"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
