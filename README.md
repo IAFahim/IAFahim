@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-24 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/PlayerMovementStateSmith/commit/c236344972870c04295ce692ec352fa48a7d4c3e"><img src="assets/repo-gallery/playermovementstatesmith.png" width="220" alt="2025-09-24 · PlayerMovementStateSmith: Idle, movement and attack state transitions"></a>
+<!-- date: 2025-09-26 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/PlantUMLDiagramNote/commit/d086076fb6662a21a8d4ca7992fbc1d6b01beed7"><img src="assets/repo-gallery/plantumldiagramnote.png" width="220" alt="2025-09-26 · PlantUMLDiagramNote: Solid and dashed sequence arrows"></a>
+<a href="https://github.com/IAFahim/SyntyHumble5/commit/e779dbe332cea9338da65cf9eaa448ac7a4808a9"><img src="assets/repo-gallery/syntyhumble5.png" width="220" alt="2025-09-26 · SyntyHumble5: Town, cars and science-fiction scene collections"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
