@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-29 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/GraphBlob/commit/6f5d8d7aca9bfcbb53e2997c114324ba23f010b7"><img src="assets/repo-gallery/graphblob.png" width="220" alt="2025-08-29 · GraphBlob: Started a Unity package with editor and runtime assemblies"></a>
-<a href="https://github.com/IAFahim/LastHope/pull/1"><img src="assets/repo-gallery/lasthope.png" width="220" alt="2025-08-29 · LastHope: Merged min and max bounds for returning objects to the play area"></a>
+<!-- date: 2025-08-31 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LastHope/pull/2"><img src="assets/repo-gallery/lasthope.png" width="220" alt="2025-08-31 · LastHope: Merged configurable world-boundary update intervals for resizing"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
