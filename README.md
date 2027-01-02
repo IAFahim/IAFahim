@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-08-27 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/GraphDB/commit/a3066866fc4ef18cfcae0b2ffc2cf59522a894ec"><img src="assets/repo-gallery/graphdb.png" width="220" alt="2025-08-27 · GraphDB: Prototyped click-to-plant crops and revised ECS graph lookups"></a>
-<a href="https://github.com/IAFahim/Hold/pull/43"><img src="assets/repo-gallery/hold.png" width="220" alt="2025-08-27 · Hold: Integrated the previously built pause-menu branch into main"></a>
+<!-- date: 2025-08-28 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Asset-Exploer/commit/96633342e476733e0b744e873a58183a67187d14"><img src="assets/repo-gallery/asset-exploer.png" width="220" alt="2025-08-28 · Asset-Exploer: Started the repository with Unity ignore rules for generated files"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
