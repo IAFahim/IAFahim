@@ -5,9 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-23 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/unity-interview-questions/commit/daffd66ce6f969f5be7421a715d28a251c942ba7"><img src="assets/repo-gallery/unity-interview-questions.png" width="220" alt="2025-09-23 · unity-interview-questions: Synced interview notes and mobile development resources"></a>
-<a href="https://github.com/IAFahim/Onet-connect-animal-clone/commit/2086a97ab13218e39206c95929561ab637937d31"><img src="assets/repo-gallery/onet-connect-animal-clone.png" width="220" alt="2025-09-23 · Onet-connect-animal-clone: Synced audio change and its revert, no net file change"></a>
+<!-- date: 2025-09-24 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/PlayerMovementStateSmith/commit/c236344972870c04295ce692ec352fa48a7d4c3e"><img src="assets/repo-gallery/playermovementstatesmith.png" width="220" alt="2025-09-24 · PlayerMovementStateSmith: Idle, movement and attack state transitions"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
