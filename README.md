@@ -5,8 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-22 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LudoLoop.server/commit/6432955d52115aa1eb765fa2edc01b642ad53acd"><img src="assets/repo-gallery/ludoloop-server.png" width="220" alt="2025-10-22 · LudoLoop.server: handling dice rolls and token moves"></a>
+<!-- date: 2025-10-23 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/Ludo/commit/1eb684a50dbe146402155d93d94c9e1a24271358"><img src="assets/repo-gallery/ludo.png" width="220" alt="2025-10-23 · Ludo: board rules for safe tiles and the home stretch"></a>
+<a href="https://github.com/IAFahim/LudoLoop/commit/e3f5fc1424febc0bc1aced1c6cb9623b696dd63c"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-23 · LudoLoop: correcting editor tile numbering to start at one"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
