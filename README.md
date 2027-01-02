@@ -5,9 +5,9 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-16 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/ASLTest/commit/565a013910a057bda2f113d0a089f7de1bf1e248"><img src="assets/repo-gallery/asltest.png" width="220" alt="2025-10-16 · ASLTest: color selection events"></a>
-<a href="https://github.com/IAFahim/LudoLoop/commit/7bea4d4f787bb82414e9d306fa43d22130392bec"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-16 · LudoLoop: server and game manager setup"></a>
+<!-- date: 2025-10-17 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/ASLTest/commit/aa56291aa9e9f669c10a1a4d7093260fed9ebb39"><img src="assets/repo-gallery/asltest.png" width="220" alt="2025-10-17 · ASLTest: cross-platform build workflows"></a>
+<a href="https://github.com/IAFahim/LudoLoop/commit/81ba62d392549cd458aa29ba118185cc68202290"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-17 · LudoLoop: web client and matchmaking work"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
