@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-10 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/state_machine_ecs/commit/a2319c93062f9a0237d5fb716e375e89cfd82053"><img src="assets/repo-gallery/state-machine-ecs.png" width="220" alt="2025-09-10 · state_machine_ecs: Host and join paths in the initial sample"></a>
+<!-- date: 2025-09-11 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/state_machine_ecs/commit/a1d46ec60b1e6c3fc045e2a9fb902aaedbb4599f"><img src="assets/repo-gallery/state-machine-ecs.png" width="220" alt="2025-09-11 · state_machine_ecs: Testing collision events"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
