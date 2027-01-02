@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-13 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LudoLoop/commit/400fabdb280b5a9b05397b05ba0d79ca200400c7"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-13 · LudoLoop: tile colors and pawn placement in the offline visualizer"></a>
+<!-- date: 2025-10-14 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LudoLoop/commit/f47658423113a25ef82f4fbfbf99713db9b9b6fe"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-14 · LudoLoop: setting up board state synchronization"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
