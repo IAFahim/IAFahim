@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-11 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/state_machine_ecs/commit/a1d46ec60b1e6c3fc045e2a9fb902aaedbb4599f"><img src="assets/repo-gallery/state-machine-ecs.png" width="220" alt="2025-09-11 · state_machine_ecs: Testing collision events"></a>
+<!-- date: 2025-09-13 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/ProblemSolvingViz/commit/56132b9b8a5d0d287add3d756edb3b893cc005d4"><img src="assets/repo-gallery/problemsolvingviz.png" width="220" alt="2025-09-13 · ProblemSolvingViz: Reset the contest template and added a console project"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
