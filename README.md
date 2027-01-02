@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-21 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LudoLoop/commit/d0d5259eca73fca6cafd4c199d9b6e17f65e355f"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-21 · LudoLoop: placing four player tokens on their base"></a>
+<!-- date: 2025-10-22 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LudoLoop.server/commit/6432955d52115aa1eb765fa2edc01b642ad53acd"><img src="assets/repo-gallery/ludoloop-server.png" width="220" alt="2025-10-22 · LudoLoop.server: handling dice rolls and token moves"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
