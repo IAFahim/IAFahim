@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-13 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/ProblemSolvingViz/commit/56132b9b8a5d0d287add3d756edb3b893cc005d4"><img src="assets/repo-gallery/problemsolvingviz.png" width="220" alt="2025-09-13 · ProblemSolvingViz: Reset the contest template and added a console project"></a>
+<!-- date: 2025-09-14 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/ProblemSolvingViz/commit/7d60066a0422ff33927b75094c4484f7c2e67fe9"><img src="assets/repo-gallery/problemsolvingviz.png" width="220" alt="2025-09-14 · ProblemSolvingViz: Started a connected-provinces graph exercise"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
