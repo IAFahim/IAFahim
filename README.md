@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-09-14 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/ProblemSolvingViz/commit/7d60066a0422ff33927b75094c4484f7c2e67fe9"><img src="assets/repo-gallery/problemsolvingviz.png" width="220" alt="2025-09-14 · ProblemSolvingViz: Started a connected-provinces graph exercise"></a>
+<!-- date: 2025-09-16 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/basic_editor/commit/058bb0ca39582ad934760722cb8db88831ba064d"><img src="assets/repo-gallery/basic-editor.png" width="220" alt="2025-09-16 · basic_editor: Configured single-file export"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
