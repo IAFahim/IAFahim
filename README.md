@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-07 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LodoGameOnline/commit/15dd1fb588a95717f86b58eeb77ce3f364a3287a"><img src="assets/repo-gallery/lodogameonline.png" width="220" alt="2025-10-07 · LodoGameOnline: dice roll and player turn diagrams"></a>
+<!-- date: 2025-10-09 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LodoGameOnline/commit/053f2715500911bebdabeabd0c3f2b858dd01a48"><img src="assets/repo-gallery/lodogameonline.png" width="220" alt="2025-10-09 · LodoGameOnline: StateSmith starter with dimmer states"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
