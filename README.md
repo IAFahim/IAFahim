@@ -5,8 +5,8 @@
 <!-- profile-progress-portrait:end -->
 
 <!-- profile-repo-gallery:start -->
-<!-- date: 2025-10-10 (Asia/Dhaka) -->
-<a href="https://github.com/IAFahim/LudoLoop/commit/616031bc61e8678d4eb458e501cafe039cd27972"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-10 · LudoLoop: modular board walls, paths and materials"></a>
+<!-- date: 2025-10-11 (Asia/Dhaka) -->
+<a href="https://github.com/IAFahim/LudoLoop/commit/e2623b399d2a9ed1e90c1a221252b2914aea1916"><img src="assets/repo-gallery/ludoloop.png" width="220" alt="2025-10-11 · LudoLoop: pawn spawning and work-in-progress dice rolls"></a>
 <!-- profile-repo-gallery:end -->
 
 <a href="https://github.com/IAFahim">
